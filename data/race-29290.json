@@ -1,0 +1,74 @@
+{
+  "raceId": "29290",
+  "raceName": "2026-11-29 シクロクロスミーティングシリーズ　シーズン2026-2027　第7戦チロルの森Day2（信州クロス）",
+  "category": "CK1",
+  "updatedAt": "2026-11-29T08:02:44.239Z",
+  "raceLapNumbers": [
+    1
+  ],
+  "excludedRowsByStatus": {
+    "DNS": 1
+  },
+  "riders": [
+    {
+      "riderId": "KNS-245-0061",
+      "name": "田中 天晴",
+      "finalPosition": 1,
+      "status": "finished",
+      "laps": [
+        {
+          "lapNumber": 1,
+          "lapTimeSec": 190.3,
+          "cumulativeTimeSec": 190.3,
+          "rankAtLap": 1
+        }
+      ],
+      "dataQuality": "ok"
+    },
+    {
+      "riderId": "CCM-267-0040",
+      "name": "高嶌 優希",
+      "finalPosition": 2,
+      "status": "finished",
+      "laps": [
+        {
+          "lapNumber": 1,
+          "lapTimeSec": 218.1,
+          "cumulativeTimeSec": 218.1,
+          "rankAtLap": 2
+        }
+      ],
+      "dataQuality": "ok"
+    },
+    {
+      "riderId": "CCM-245-0035",
+      "name": "大槻 晴",
+      "finalPosition": 3,
+      "status": "finished",
+      "laps": [
+        {
+          "lapNumber": 1,
+          "lapTimeSec": 245.2,
+          "cumulativeTimeSec": 245.2,
+          "rankAtLap": 3
+        }
+      ],
+      "dataQuality": "ok"
+    },
+    {
+      "riderId": "CCM-267-0006",
+      "name": "坂本 麓太朗",
+      "finalPosition": 4,
+      "status": "finished",
+      "laps": [
+        {
+          "lapNumber": 1,
+          "lapTimeSec": 272.3,
+          "cumulativeTimeSec": 272.3,
+          "rankAtLap": 4
+        }
+      ],
+      "dataQuality": "ok"
+    }
+  ]
+}

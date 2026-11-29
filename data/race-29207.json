@@ -1,0 +1,40 @@
+{
+  "raceId": "29207",
+  "raceName": "2026-11-29 九州クロス第1戦　芦屋海浜公園大会（九州クロス）",
+  "category": "WU17",
+  "updatedAt": "2026-11-29T08:02:35.283Z",
+  "raceLapNumbers": [
+    1,
+    2,
+    3
+  ],
+  "riders": [
+    {
+      "riderId": "YGC-245-0004",
+      "name": "安東 紬",
+      "finalPosition": 1,
+      "status": "finished",
+      "laps": [
+        {
+          "lapNumber": 1,
+          "lapTimeSec": 605.1,
+          "cumulativeTimeSec": 605.1,
+          "rankAtLap": 1
+        },
+        {
+          "lapNumber": 2,
+          "lapTimeSec": 699.9,
+          "cumulativeTimeSec": 1305,
+          "rankAtLap": 1
+        },
+        {
+          "lapNumber": 3,
+          "lapTimeSec": 701.8,
+          "cumulativeTimeSec": 2006.8,
+          "rankAtLap": 1
+        }
+      ],
+      "dataQuality": "ok"
+    }
+  ]
+}

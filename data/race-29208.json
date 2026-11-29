@@ -1,0 +1,40 @@
+{
+  "raceId": "29208",
+  "raceName": "2026-11-29 九州クロス第1戦　芦屋海浜公園大会（九州クロス）",
+  "category": "WU15",
+  "updatedAt": "2026-11-29T08:02:36.516Z",
+  "raceLapNumbers": [
+    1,
+    2,
+    3
+  ],
+  "riders": [
+    {
+      "riderId": "QCX-201-0048",
+      "name": "濱崎 七海",
+      "finalPosition": 1,
+      "status": "finished",
+      "laps": [
+        {
+          "lapNumber": 1,
+          "lapTimeSec": 668.9,
+          "cumulativeTimeSec": 668.9,
+          "rankAtLap": 1
+        },
+        {
+          "lapNumber": 2,
+          "lapTimeSec": 703.5,
+          "cumulativeTimeSec": 1372.4,
+          "rankAtLap": 1
+        },
+        {
+          "lapNumber": 3,
+          "lapTimeSec": 733.2,
+          "cumulativeTimeSec": 2105.6,
+          "rankAtLap": 1
+        }
+      ],
+      "dataQuality": "ok"
+    }
+  ]
+}

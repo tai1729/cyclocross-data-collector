@@ -3,15 +3,414 @@
   "source": "https://data.cyclocross.jp",
   "counts": {
     "seasons": 10,
-    "events": 599,
-    "races": 9019,
-    "resultRowsAvailable": 163124,
-    "lapEnabledRaces": 8477,
+    "events": 602,
+    "races": 9055,
+    "resultRowsAvailable": 163368,
+    "lapEnabledRaces": 8512,
     "resultOnlyRaces": 393,
-    "unavailableRaces": 149,
-    "indexedRiders": 11555
+    "unavailableRaces": 150,
+    "indexedRiders": 11591
   },
   "events": [
+    {
+      "meetId": "CCM-267-007",
+      "season": "2026-27",
+      "meetDate": "2026-11-29",
+      "series": "信州",
+      "meetName": "シクロクロスミーティングシリーズ　シーズン2026-2027　第7戦チロルの森Day2",
+      "categories": [
+        {
+          "raceId": "29288",
+          "name": "ME1",
+          "order": 0,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 21,
+          "lapRecords": 169,
+          "excludedRowsByStatus": {
+            "DNS": 1
+          }
+        },
+        {
+          "raceId": "29286",
+          "name": "ME2",
+          "order": 1,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 16,
+          "lapRecords": 77,
+          "excludedRowsByStatus": {
+            "DNS": 3
+          }
+        },
+        {
+          "raceId": "29280",
+          "name": "ME3",
+          "order": 2,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 6,
+          "lapRecords": 18,
+          "excludedRowsByStatus": {
+            "DNS": 2
+          }
+        },
+        {
+          "raceId": "29278",
+          "name": "ME4",
+          "order": 3,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 10,
+          "lapRecords": 28,
+          "excludedRowsByStatus": {
+            "DNS": 1
+          }
+        },
+        {
+          "raceId": "29285",
+          "name": "WE1",
+          "order": 4,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 3,
+          "lapRecords": 15
+        },
+        {
+          "raceId": "29287",
+          "name": "MM45",
+          "order": 5,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 1,
+          "lapRecords": 4
+        },
+        {
+          "raceId": "29283",
+          "name": "MM50",
+          "order": 6,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 5,
+          "lapRecords": 14
+        },
+        {
+          "raceId": "29281",
+          "name": "MM55",
+          "order": 7,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 8,
+          "lapRecords": 21,
+          "excludedRowsByStatus": {
+            "DNS": 1
+          }
+        },
+        {
+          "raceId": "29282",
+          "name": "MM60",
+          "order": 8,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 4,
+          "lapRecords": 11
+        },
+        {
+          "raceId": "29284",
+          "name": "MM65",
+          "order": 9,
+          "resultAvailability": "unavailable",
+          "lapDataAvailability": "unavailable",
+          "resultRows": 0,
+          "lapRecords": 0,
+          "excludedRowsByStatus": {
+            "DNS": 1
+          }
+        },
+        {
+          "raceId": "29279",
+          "name": "WM",
+          "order": 10,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 1,
+          "lapRecords": 3
+        },
+        {
+          "raceId": "29289",
+          "name": "MJ",
+          "order": 11,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 1,
+          "lapRecords": 5,
+          "excludedRowsByStatus": {
+            "DNS": 1
+          }
+        },
+        {
+          "raceId": "29291",
+          "name": "CK2",
+          "order": 12,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 4,
+          "lapRecords": 8
+        },
+        {
+          "raceId": "29290",
+          "name": "CK1",
+          "order": 13,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 4,
+          "lapRecords": 4,
+          "excludedRowsByStatus": {
+            "DNS": 1
+          }
+        }
+      ]
+    },
+    {
+      "meetId": "KYU-267-001",
+      "season": "2026-27",
+      "meetDate": "2026-11-29",
+      "series": "九州",
+      "meetName": "九州クロス第1戦　芦屋海浜公園大会",
+      "categories": [
+        {
+          "raceId": "29212",
+          "name": "ME1",
+          "order": 0,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 11,
+          "lapRecords": 86
+        },
+        {
+          "raceId": "29214",
+          "name": "ME2",
+          "order": 1,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 8,
+          "lapRecords": 36,
+          "excludedRowsByStatus": {
+            "DNS": 3
+          }
+        },
+        {
+          "raceId": "29203",
+          "name": "ME3+4",
+          "order": 2,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 19,
+          "lapRecords": 73,
+          "excludedRowsByStatus": {
+            "DNS": 3
+          }
+        },
+        {
+          "raceId": "29216",
+          "name": "WE1",
+          "order": 3,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 3,
+          "lapRecords": 14
+        },
+        {
+          "raceId": "29206",
+          "name": "WE2+3",
+          "order": 4,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 9,
+          "lapRecords": 28,
+          "excludedRowsByStatus": {
+            "DNS": 1
+          }
+        },
+        {
+          "raceId": "29213",
+          "name": "MM1",
+          "order": 5,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 9,
+          "lapRecords": 45
+        },
+        {
+          "raceId": "29202",
+          "name": "MM2+3",
+          "order": 6,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 45,
+          "lapRecords": 159,
+          "excludedRowsByStatus": {
+            "DNS": 3
+          }
+        },
+        {
+          "raceId": "29215",
+          "name": "MJ",
+          "order": 7,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 2,
+          "lapRecords": 1
+        },
+        {
+          "raceId": "29204",
+          "name": "MU17",
+          "order": 8,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 2,
+          "lapRecords": 8
+        },
+        {
+          "raceId": "29207",
+          "name": "WU17",
+          "order": 9,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 1,
+          "lapRecords": 3
+        },
+        {
+          "raceId": "29205",
+          "name": "MU15",
+          "order": 10,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 2,
+          "lapRecords": 8
+        },
+        {
+          "raceId": "29208",
+          "name": "WU15",
+          "order": 11,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 1,
+          "lapRecords": 3
+        },
+        {
+          "raceId": "29209",
+          "name": "CK3",
+          "order": 12,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 7,
+          "lapRecords": 39,
+          "excludedRowsByStatus": {
+            "DNS": 1
+          }
+        },
+        {
+          "raceId": "29210",
+          "name": "CK2",
+          "order": 13,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 7,
+          "lapRecords": 33
+        },
+        {
+          "raceId": "29211",
+          "name": "CK1",
+          "order": 14,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 5,
+          "lapRecords": 21
+        }
+      ]
+    },
+    {
+      "meetId": "TYM-267-001",
+      "season": "2026-27",
+      "meetDate": "2026-11-29",
+      "series": "富山",
+      "meetName": "朝日町自転車オフロード祭り２０２６",
+      "categories": [
+        {
+          "raceId": "29298",
+          "name": "ME1",
+          "order": 0,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 5,
+          "lapRecords": 55
+        },
+        {
+          "raceId": "29295",
+          "name": "ME2",
+          "order": 1,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 5,
+          "lapRecords": 40,
+          "excludedRowsByStatus": {
+            "DNS": 1
+          }
+        },
+        {
+          "raceId": "29292",
+          "name": "ME3",
+          "order": 2,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 3,
+          "lapRecords": 18
+        },
+        {
+          "raceId": "29293",
+          "name": "ME4",
+          "order": 3,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 3,
+          "lapRecords": 16
+        },
+        {
+          "raceId": "29296",
+          "name": "WE1",
+          "order": 4,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 1,
+          "lapRecords": 6
+        },
+        {
+          "raceId": "29297",
+          "name": "MM1",
+          "order": 5,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 6,
+          "lapRecords": 44,
+          "excludedRowsByStatus": {
+            "DNS": 1
+          }
+        },
+        {
+          "raceId": "29294",
+          "name": "MM2+3",
+          "order": 6,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 6,
+          "lapRecords": 35,
+          "excludedRowsByStatus": {
+            "DNS": 2
+          }
+        }
+      ]
+    },
     {
       "meetId": "CCM-267-006",
       "season": "2026-27",
