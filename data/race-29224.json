@@ -1,0 +1,94 @@
+{
+  "raceId": "29224",
+  "raceName": "2026-11-29 富士山御殿場シクロクロス Supported by 湘南CX（湘南シクロクロス）",
+  "category": "WM",
+  "updatedAt": "2026-11-30T03:02:29.981Z",
+  "raceLapNumbers": [
+    1,
+    2,
+    3
+  ],
+  "riders": [
+    {
+      "riderId": "XTK-000-1501",
+      "name": "西山 みゆき",
+      "finalPosition": 1,
+      "status": "finished",
+      "laps": [
+        {
+          "lapNumber": 1,
+          "lapTimeSec": 493.5,
+          "cumulativeTimeSec": 493.5,
+          "rankAtLap": 1
+        },
+        {
+          "lapNumber": 2,
+          "lapTimeSec": 462.6,
+          "cumulativeTimeSec": 956.1,
+          "rankAtLap": 1
+        },
+        {
+          "lapNumber": 3,
+          "lapTimeSec": 489.6,
+          "cumulativeTimeSec": 1445.7,
+          "rankAtLap": 1
+        }
+      ],
+      "dataQuality": "ok"
+    },
+    {
+      "riderId": "CHB-178-0041",
+      "name": "小林 慧美",
+      "finalPosition": 2,
+      "status": "finished",
+      "laps": [
+        {
+          "lapNumber": 1,
+          "lapTimeSec": 527.6,
+          "cumulativeTimeSec": 527.6,
+          "rankAtLap": 2
+        },
+        {
+          "lapNumber": 2,
+          "lapTimeSec": 489.2,
+          "cumulativeTimeSec": 1016.8,
+          "rankAtLap": 2
+        },
+        {
+          "lapNumber": 3,
+          "lapTimeSec": 491.9,
+          "cumulativeTimeSec": 1508.7,
+          "rankAtLap": 2
+        }
+      ],
+      "dataQuality": "ok"
+    },
+    {
+      "riderId": "CCM-223-9001",
+      "name": "小幡 智恵子",
+      "finalPosition": 3,
+      "status": "finished",
+      "laps": [
+        {
+          "lapNumber": 1,
+          "lapTimeSec": 588.7,
+          "cumulativeTimeSec": 588.7,
+          "rankAtLap": 3
+        },
+        {
+          "lapNumber": 2,
+          "lapTimeSec": 538.7,
+          "cumulativeTimeSec": 1127.4,
+          "rankAtLap": 3
+        },
+        {
+          "lapNumber": 3,
+          "lapTimeSec": 535.2,
+          "cumulativeTimeSec": 1662.6,
+          "rankAtLap": 3
+        }
+      ],
+      "dataQuality": "ok"
+    }
+  ]
+}

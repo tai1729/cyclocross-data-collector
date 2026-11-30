@@ -1,0 +1,43 @@
+{
+  "raceId": "29221",
+  "raceName": "2026-11-29 富士山御殿場シクロクロス Supported by 湘南CX（湘南シクロクロス）",
+  "category": "WU17",
+  "updatedAt": "2026-11-30T03:02:28.540Z",
+  "raceLapNumbers": [
+    1,
+    2,
+    3
+  ],
+  "excludedRowsByStatus": {
+    "DNS": 1
+  },
+  "riders": [
+    {
+      "riderId": "CCM-212-0006",
+      "name": "綱嶋 勇音",
+      "finalPosition": 1,
+      "status": "finished",
+      "laps": [
+        {
+          "lapNumber": 1,
+          "lapTimeSec": 518.5,
+          "cumulativeTimeSec": 518.5,
+          "rankAtLap": 1
+        },
+        {
+          "lapNumber": 2,
+          "lapTimeSec": 481.6,
+          "cumulativeTimeSec": 1000.1,
+          "rankAtLap": 1
+        },
+        {
+          "lapNumber": 3,
+          "lapTimeSec": 497.6,
+          "cumulativeTimeSec": 1497.7,
+          "rankAtLap": 1
+        }
+      ],
+      "dataQuality": "ok"
+    }
+  ]
+}

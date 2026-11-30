@@ -1,0 +1,54 @@
+{
+  "raceId": "29234",
+  "raceName": "2026-11-29 富士山御殿場シクロクロス Supported by 湘南CX（湘南シクロクロス）",
+  "category": "MM35",
+  "updatedAt": "2026-11-30T03:02:33.061Z",
+  "raceLapNumbers": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "riders": [
+    {
+      "riderId": "CXK-167-0133",
+      "name": "倉持 和弘",
+      "finalPosition": 1,
+      "status": "finished",
+      "laps": [
+        {
+          "lapNumber": 1,
+          "lapTimeSec": 526.7,
+          "cumulativeTimeSec": 526.7,
+          "rankAtLap": 1
+        },
+        {
+          "lapNumber": 2,
+          "lapTimeSec": 489.1,
+          "cumulativeTimeSec": 1015.8,
+          "rankAtLap": 1
+        },
+        {
+          "lapNumber": 3,
+          "lapTimeSec": 473.3,
+          "cumulativeTimeSec": 1489.1,
+          "rankAtLap": 1
+        },
+        {
+          "lapNumber": 4,
+          "lapTimeSec": 474.1,
+          "cumulativeTimeSec": 1963.2,
+          "rankAtLap": 1
+        },
+        {
+          "lapNumber": 5,
+          "lapTimeSec": 469.2,
+          "cumulativeTimeSec": 2432.4,
+          "rankAtLap": 1
+        }
+      ],
+      "dataQuality": "ok"
+    }
+  ]
+}

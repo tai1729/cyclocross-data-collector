@@ -1,0 +1,43 @@
+{
+  "raceId": "29222",
+  "raceName": "2026-11-29 富士山御殿場シクロクロス Supported by 湘南CX（湘南シクロクロス）",
+  "category": "WU15",
+  "updatedAt": "2026-11-30T03:02:28.743Z",
+  "raceLapNumbers": [
+    1,
+    2,
+    3
+  ],
+  "excludedRowsByStatus": {
+    "DNS": 1
+  },
+  "riders": [
+    {
+      "riderId": "TKI-223-0077",
+      "name": "岡田 明子",
+      "finalPosition": 1,
+      "status": "finished",
+      "laps": [
+        {
+          "lapNumber": 1,
+          "lapTimeSec": 518.5,
+          "cumulativeTimeSec": 518.5,
+          "rankAtLap": 1
+        },
+        {
+          "lapNumber": 2,
+          "lapTimeSec": 466.8,
+          "cumulativeTimeSec": 985.3,
+          "rankAtLap": 1
+        },
+        {
+          "lapNumber": 3,
+          "lapTimeSec": 480.6,
+          "cumulativeTimeSec": 1465.9,
+          "rankAtLap": 1
+        }
+      ],
+      "dataQuality": "ok"
+    }
+  ]
+}
