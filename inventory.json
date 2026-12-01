@@ -5,7 +5,7 @@
     "seasons": 10,
     "events": 603,
     "races": 9078,
-    "resultRowsAvailable": 163750,
+    "resultRowsAvailable": 163751,
     "lapEnabledRaces": 8535,
     "resultOnlyRaces": 393,
     "unavailableRaces": 150,
@@ -226,11 +226,8 @@
           "order": 4,
           "resultAvailability": "available",
           "lapDataAvailability": "enabled",
-          "resultRows": 9,
-          "lapRecords": 28,
-          "excludedRowsByStatus": {
-            "DNS": 1
-          }
+          "resultRows": 10,
+          "lapRecords": 28
         },
         {
           "raceId": "29213",
@@ -248,7 +245,7 @@
           "resultAvailability": "available",
           "lapDataAvailability": "enabled",
           "resultRows": 45,
-          "lapRecords": 159,
+          "lapRecords": 160,
           "excludedRowsByStatus": {
             "DNS": 3
           }
