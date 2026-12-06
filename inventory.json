@@ -5,11 +5,11 @@
     "seasons": 10,
     "events": 604,
     "races": 9097,
-    "resultRowsAvailable": 163785,
-    "lapEnabledRaces": 8539,
+    "resultRowsAvailable": 163861,
+    "lapEnabledRaces": 8542,
     "resultOnlyRaces": 393,
-    "unavailableRaces": 165,
-    "indexedRiders": 11609
+    "unavailableRaces": 162,
+    "indexedRiders": 11622
   },
   "events": [
     {
@@ -50,10 +50,13 @@
           "raceId": "29452",
           "name": "ME4",
           "order": 3,
-          "resultAvailability": "unavailable",
-          "lapDataAvailability": "unavailable",
-          "resultRows": 0,
-          "lapRecords": 0
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 31,
+          "lapRecords": 108,
+          "excludedRowsByStatus": {
+            "DNS": 8
+          }
         },
         {
           "raceId": "29457",
@@ -104,19 +107,25 @@
           "raceId": "29453",
           "name": "MM3A",
           "order": 9,
-          "resultAvailability": "unavailable",
-          "lapDataAvailability": "unavailable",
-          "resultRows": 0,
-          "lapRecords": 0
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 24,
+          "lapRecords": 71,
+          "excludedRowsByStatus": {
+            "DNS": 6
+          }
         },
         {
           "raceId": "29454",
           "name": "MM3B",
           "order": 10,
-          "resultAvailability": "unavailable",
-          "lapDataAvailability": "unavailable",
-          "resultRows": 0,
-          "lapRecords": 0
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 21,
+          "lapRecords": 65,
+          "excludedRowsByStatus": {
+            "DNS": 8
+          }
         },
         {
           "raceId": "29458",
