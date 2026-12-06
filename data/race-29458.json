@@ -2,6 +2,239 @@
   "raceId": "29458",
   "raceName": "2026-12-06 東海シクロクロス 第2戦 愛知県 東郷ケッターパーク（東海クロス）",
   "category": "MJ",
-  "updatedAt": "2026-12-06T01:02:37.538Z",
-  "riders": []
+  "updatedAt": "2026-12-06T04:02:28.105Z",
+  "raceLapNumbers": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "excludedRowsByStatus": {
+    "DNS": 1
+  },
+  "riders": [
+    {
+      "riderId": "CCM-156-0020",
+      "name": "近藤 虎流",
+      "finalPosition": 1,
+      "status": "finished",
+      "laps": [
+        {
+          "lapNumber": 1,
+          "lapTimeSec": 508.9,
+          "cumulativeTimeSec": 508.9,
+          "rankAtLap": 1
+        },
+        {
+          "lapNumber": 2,
+          "lapTimeSec": 486.5,
+          "cumulativeTimeSec": 995.4,
+          "rankAtLap": 1
+        },
+        {
+          "lapNumber": 3,
+          "lapTimeSec": 489.4,
+          "cumulativeTimeSec": 1484.8,
+          "rankAtLap": 1
+        },
+        {
+          "lapNumber": 4,
+          "lapTimeSec": 483,
+          "cumulativeTimeSec": 1967.8,
+          "rankAtLap": 1
+        },
+        {
+          "lapNumber": 5,
+          "lapTimeSec": 495.2,
+          "cumulativeTimeSec": 2463,
+          "rankAtLap": 1
+        }
+      ],
+      "dataQuality": "ok"
+    },
+    {
+      "riderId": "TKI-178-0064",
+      "name": "山中 祐輝",
+      "finalPosition": 2,
+      "status": "finished",
+      "laps": [
+        {
+          "lapNumber": 1,
+          "lapTimeSec": 591,
+          "cumulativeTimeSec": 591,
+          "rankAtLap": 2
+        },
+        {
+          "lapNumber": 2,
+          "lapTimeSec": 591.7,
+          "cumulativeTimeSec": 1182.7,
+          "rankAtLap": 2
+        },
+        {
+          "lapNumber": 3,
+          "lapTimeSec": 557.8,
+          "cumulativeTimeSec": 1740.5,
+          "rankAtLap": 2
+        },
+        {
+          "lapNumber": 4,
+          "lapTimeSec": 559.9,
+          "cumulativeTimeSec": 2300.4,
+          "rankAtLap": 2
+        },
+        {
+          "lapNumber": 5,
+          "lapTimeSec": 523.4,
+          "cumulativeTimeSec": 2823.8,
+          "rankAtLap": 2
+        }
+      ],
+      "dataQuality": "ok"
+    },
+    {
+      "riderId": "TKI-267-0047",
+      "name": "横地 泰河",
+      "finalPosition": 3,
+      "status": "finished",
+      "laps": [
+        {
+          "lapNumber": 1,
+          "lapTimeSec": 600.3,
+          "cumulativeTimeSec": 600.3,
+          "rankAtLap": 3
+        },
+        {
+          "lapNumber": 2,
+          "lapTimeSec": 603.1,
+          "cumulativeTimeSec": 1203.4,
+          "rankAtLap": 3
+        },
+        {
+          "lapNumber": 3,
+          "lapTimeSec": 567.3,
+          "cumulativeTimeSec": 1770.7,
+          "rankAtLap": 3
+        },
+        {
+          "lapNumber": 4,
+          "lapTimeSec": 548.5,
+          "cumulativeTimeSec": 2319.2,
+          "rankAtLap": 4
+        },
+        {
+          "lapNumber": 5,
+          "lapTimeSec": 587.7,
+          "cumulativeTimeSec": 2906.9,
+          "rankAtLap": 3
+        }
+      ],
+      "dataQuality": "ok"
+    },
+    {
+      "riderId": "TKI-245-0118",
+      "name": "佐野 雷愛",
+      "finalPosition": 4,
+      "status": "finished",
+      "laps": [
+        {
+          "lapNumber": 1,
+          "lapTimeSec": 636.2,
+          "cumulativeTimeSec": 636.2,
+          "rankAtLap": 4
+        },
+        {
+          "lapNumber": 2,
+          "lapTimeSec": 591.3,
+          "cumulativeTimeSec": 1227.5,
+          "rankAtLap": 4
+        },
+        {
+          "lapNumber": 3,
+          "lapTimeSec": 543.2,
+          "cumulativeTimeSec": 1770.7,
+          "rankAtLap": 4
+        },
+        {
+          "lapNumber": 4,
+          "lapTimeSec": 547.5,
+          "cumulativeTimeSec": 2318.2,
+          "rankAtLap": 3
+        },
+        {
+          "lapNumber": 5,
+          "lapTimeSec": 616.5,
+          "cumulativeTimeSec": 2934.7,
+          "rankAtLap": 4
+        }
+      ],
+      "dataQuality": "ok"
+    },
+    {
+      "riderId": "CCM-267-0002",
+      "name": "清水 京一朗",
+      "finalPosition": 5,
+      "status": "finished",
+      "laps": [
+        {
+          "lapNumber": 1,
+          "lapTimeSec": 758.7,
+          "cumulativeTimeSec": 758.7,
+          "rankAtLap": 5
+        },
+        {
+          "lapNumber": 2,
+          "lapTimeSec": 666.7,
+          "cumulativeTimeSec": 1425.4,
+          "rankAtLap": 5
+        },
+        {
+          "lapNumber": 3,
+          "lapTimeSec": 601.7,
+          "cumulativeTimeSec": 2027.1,
+          "rankAtLap": 5
+        },
+        {
+          "lapNumber": 4,
+          "lapTimeSec": 610.1,
+          "cumulativeTimeSec": 2637.2,
+          "rankAtLap": 5
+        }
+      ],
+      "dataQuality": "ok"
+    },
+    {
+      "riderId": "TKI-167-0067",
+      "name": "高橋 佑介",
+      "finalPosition": 6,
+      "status": "finished",
+      "laps": [
+        {
+          "lapNumber": 1,
+          "lapTimeSec": 763.5,
+          "cumulativeTimeSec": 763.5,
+          "rankAtLap": 6
+        },
+        {
+          "lapNumber": 2,
+          "lapTimeSec": 716,
+          "cumulativeTimeSec": 1479.5,
+          "rankAtLap": 6
+        },
+        {
+          "lapNumber": 3,
+          "lapTimeSec": 692,
+          "cumulativeTimeSec": 2171.5,
+          "rankAtLap": 6
+        },
+        {
+          "lapNumber": 4,
+          "lapTimeSec": 659.3,
+          "cumulativeTimeSec": 2830.8,
+          "rankAtLap": 6
+        }
+      ],
+      "dataQuality": "ok"
+    }
+  ]
 }

@@ -5,11 +5,11 @@
     "seasons": 10,
     "events": 604,
     "races": 9097,
-    "resultRowsAvailable": 163940,
-    "lapEnabledRaces": 8544,
+    "resultRowsAvailable": 163971,
+    "lapEnabledRaces": 8551,
     "resultOnlyRaces": 393,
-    "unavailableRaces": 160,
-    "indexedRiders": 11622
+    "unavailableRaces": 153,
+    "indexedRiders": 11626
   },
   "events": [
     {
@@ -65,19 +65,25 @@
           "raceId": "29457",
           "name": "WE1",
           "order": 4,
-          "resultAvailability": "unavailable",
-          "lapDataAvailability": "unavailable",
-          "resultRows": 0,
-          "lapRecords": 0
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 5,
+          "lapRecords": 20,
+          "excludedRowsByStatus": {
+            "DNS": 1
+          }
         },
         {
           "raceId": "29463",
           "name": "WE2",
           "order": 5,
-          "resultAvailability": "unavailable",
-          "lapDataAvailability": "unavailable",
-          "resultRows": 0,
-          "lapRecords": 0
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 5,
+          "lapRecords": 12,
+          "excludedRowsByStatus": {
+            "DNS": 1
+          }
         },
         {
           "raceId": "29449",
@@ -137,46 +143,55 @@
           "raceId": "29458",
           "name": "MJ",
           "order": 11,
-          "resultAvailability": "unavailable",
-          "lapDataAvailability": "unavailable",
-          "resultRows": 0,
-          "lapRecords": 0
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 6,
+          "lapRecords": 28,
+          "excludedRowsByStatus": {
+            "DNS": 1
+          }
         },
         {
           "raceId": "29459",
           "name": "MU17",
           "order": 12,
-          "resultAvailability": "unavailable",
-          "lapDataAvailability": "unavailable",
-          "resultRows": 0,
-          "lapRecords": 0
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 5,
+          "lapRecords": 15,
+          "excludedRowsByStatus": {
+            "DNS": 2
+          }
         },
         {
           "raceId": "29461",
           "name": "WU17",
           "order": 13,
-          "resultAvailability": "unavailable",
-          "lapDataAvailability": "unavailable",
-          "resultRows": 0,
-          "lapRecords": 0
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 1,
+          "lapRecords": 3
         },
         {
           "raceId": "29460",
           "name": "MU15",
           "order": 14,
-          "resultAvailability": "unavailable",
-          "lapDataAvailability": "unavailable",
-          "resultRows": 0,
-          "lapRecords": 0
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 6,
+          "lapRecords": 15,
+          "excludedRowsByStatus": {
+            "DNS": 1
+          }
         },
         {
           "raceId": "29462",
           "name": "WU15",
           "order": 15,
-          "resultAvailability": "unavailable",
-          "lapDataAvailability": "unavailable",
-          "resultRows": 0,
-          "lapRecords": 0
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 3,
+          "lapRecords": 8
         },
         {
           "raceId": "29448",
