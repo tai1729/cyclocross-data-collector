@@ -3,13 +3,13 @@
   "source": "https://data.cyclocross.jp",
   "counts": {
     "seasons": 10,
-    "events": 605,
-    "races": 9121,
-    "resultRowsAvailable": 164573,
-    "lapEnabledRaces": 8578,
+    "events": 606,
+    "races": 9132,
+    "resultRowsAvailable": 164610,
+    "lapEnabledRaces": 8588,
     "resultOnlyRaces": 393,
-    "unavailableRaces": 150,
-    "indexedRiders": 11635
+    "unavailableRaces": 151,
+    "indexedRiders": 11637
   },
   "events": [
     {
@@ -513,6 +513,123 @@
           "excludedRowsByStatus": {
             "DNS": 2
           }
+        }
+      ]
+    },
+    {
+      "meetId": "YGC-267-001",
+      "season": "2026-27",
+      "meetDate": "2026-12-06",
+      "series": "山口",
+      "meetName": "2026-27シーズン_山口シクロクロス第1戦_リフレッシュパーク豊浦ステージ",
+      "categories": [
+        {
+          "raceId": "29501",
+          "name": "ME1",
+          "order": 0,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 4,
+          "lapRecords": 36
+        },
+        {
+          "raceId": "29497",
+          "name": "ME2",
+          "order": 1,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 7,
+          "lapRecords": 42
+        },
+        {
+          "raceId": "29496",
+          "name": "ME3+4",
+          "order": 2,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 9,
+          "lapRecords": 36,
+          "excludedRowsByStatus": {
+            "DNS": 3
+          }
+        },
+        {
+          "raceId": "29500",
+          "name": "WE1",
+          "order": 3,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 1,
+          "lapRecords": 5
+        },
+        {
+          "raceId": "29494",
+          "name": "WE2+3",
+          "order": 4,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 3,
+          "lapRecords": 10
+        },
+        {
+          "raceId": "29498",
+          "name": "MM1",
+          "order": 5,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 2,
+          "lapRecords": 12,
+          "excludedRowsByStatus": {
+            "DNS": 2
+          }
+        },
+        {
+          "raceId": "29493",
+          "name": "MM2+3",
+          "order": 6,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 8,
+          "lapRecords": 32,
+          "excludedRowsByStatus": {
+            "DNS": 1
+          }
+        },
+        {
+          "raceId": "29499",
+          "name": "MJ",
+          "order": 7,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 1,
+          "lapRecords": 6
+        },
+        {
+          "raceId": "29495",
+          "name": "MU15",
+          "order": 8,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 1,
+          "lapRecords": 4
+        },
+        {
+          "raceId": "29492",
+          "name": "CK3",
+          "order": 9,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 1,
+          "lapRecords": 2
+        },
+        {
+          "raceId": "29491",
+          "name": "CK1",
+          "order": 10,
+          "resultAvailability": "unavailable",
+          "lapDataAvailability": "unavailable",
+          "resultRows": 0,
+          "lapRecords": 0
         }
       ]
     },

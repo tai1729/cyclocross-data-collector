@@ -1,0 +1,101 @@
+{
+  "raceId": "29494",
+  "raceName": "2026-12-06 2026-27シーズン_山口シクロクロス第1戦_リフレッシュパーク豊浦ステージ（山口シクロクロス）",
+  "category": "WE2+3",
+  "updatedAt": "2026-12-06T10:03:05.903Z",
+  "raceLapNumbers": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "riders": [
+    {
+      "riderId": "YGC-234-0014",
+      "name": "徳永 穂乃花",
+      "finalPosition": 1,
+      "status": "finished",
+      "laps": [
+        {
+          "lapNumber": 1,
+          "lapTimeSec": 549.4,
+          "cumulativeTimeSec": 549.4,
+          "rankAtLap": 1
+        },
+        {
+          "lapNumber": 2,
+          "lapTimeSec": 481.8,
+          "cumulativeTimeSec": 1031.2,
+          "rankAtLap": 1
+        },
+        {
+          "lapNumber": 3,
+          "lapTimeSec": 503,
+          "cumulativeTimeSec": 1534.2,
+          "rankAtLap": 1
+        },
+        {
+          "lapNumber": 4,
+          "lapTimeSec": 523.6,
+          "cumulativeTimeSec": 2057.8,
+          "rankAtLap": 1
+        }
+      ],
+      "dataQuality": "ok"
+    },
+    {
+      "riderId": "CCH-178-0053",
+      "name": "小林 綾子",
+      "finalPosition": 2,
+      "status": "finished",
+      "laps": [
+        {
+          "lapNumber": 1,
+          "lapTimeSec": 681.8,
+          "cumulativeTimeSec": 681.8,
+          "rankAtLap": 2
+        },
+        {
+          "lapNumber": 2,
+          "lapTimeSec": 633.2,
+          "cumulativeTimeSec": 1315,
+          "rankAtLap": 2
+        },
+        {
+          "lapNumber": 3,
+          "lapTimeSec": 641.3,
+          "cumulativeTimeSec": 1956.3,
+          "rankAtLap": 2
+        }
+      ],
+      "dataQuality": "ok"
+    },
+    {
+      "riderId": "QCX-201-0048",
+      "name": "濱崎 七海",
+      "finalPosition": 3,
+      "status": "finished",
+      "laps": [
+        {
+          "lapNumber": 1,
+          "lapTimeSec": 724.4,
+          "cumulativeTimeSec": 724.4,
+          "rankAtLap": 3
+        },
+        {
+          "lapNumber": 2,
+          "lapTimeSec": 688.9,
+          "cumulativeTimeSec": 1413.3,
+          "rankAtLap": 3
+        },
+        {
+          "lapNumber": 3,
+          "lapTimeSec": 729.9,
+          "cumulativeTimeSec": 2143.2,
+          "rankAtLap": 3
+        }
+      ],
+      "dataQuality": "ok"
+    }
+  ]
+}
