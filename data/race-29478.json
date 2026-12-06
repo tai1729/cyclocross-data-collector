@@ -1,0 +1,67 @@
+{
+  "raceId": "29478",
+  "raceName": "2026-12-06 関西シクロクロス 第5戦 マキノ（関西クロス）",
+  "category": "E5",
+  "updatedAt": "2026-12-06T07:02:51.586Z",
+  "raceLapNumbers": [
+    1,
+    2,
+    3
+  ],
+  "riders": [
+    {
+      "riderId": "TKI-256-0090",
+      "name": "中野 信博",
+      "finalPosition": 1,
+      "status": "finished",
+      "laps": [
+        {
+          "lapNumber": 1,
+          "lapTimeSec": 386,
+          "cumulativeTimeSec": 386,
+          "rankAtLap": 1
+        },
+        {
+          "lapNumber": 2,
+          "lapTimeSec": 360.4,
+          "cumulativeTimeSec": 746.4,
+          "rankAtLap": 1
+        },
+        {
+          "lapNumber": 3,
+          "lapTimeSec": 354.2,
+          "cumulativeTimeSec": 1100.6,
+          "rankAtLap": 1
+        }
+      ],
+      "dataQuality": "ok"
+    },
+    {
+      "riderId": "KNS-267-0089",
+      "name": "小松 宏哉",
+      "finalPosition": 2,
+      "status": "finished",
+      "laps": [
+        {
+          "lapNumber": 1,
+          "lapTimeSec": 419.5,
+          "cumulativeTimeSec": 419.5,
+          "rankAtLap": 2
+        },
+        {
+          "lapNumber": 2,
+          "lapTimeSec": 412.8,
+          "cumulativeTimeSec": 832.3,
+          "rankAtLap": 2
+        },
+        {
+          "lapNumber": 3,
+          "lapTimeSec": 396.7,
+          "cumulativeTimeSec": 1229,
+          "rankAtLap": 2
+        }
+      ],
+      "dataQuality": "ok"
+    }
+  ]
+}

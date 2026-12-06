@@ -1,0 +1,82 @@
+{
+  "raceId": "29484",
+  "raceName": "2026-12-06 関西シクロクロス 第5戦 マキノ（関西クロス）",
+  "category": "W3",
+  "updatedAt": "2026-12-06T07:02:53.396Z",
+  "raceLapNumbers": [
+    1,
+    2,
+    3
+  ],
+  "riders": [
+    {
+      "riderId": "KNS-256-0162",
+      "name": "上中 ゆかり",
+      "finalPosition": 1,
+      "status": "finished",
+      "laps": [
+        {
+          "lapNumber": 1,
+          "lapTimeSec": 451.4,
+          "cumulativeTimeSec": 451.4,
+          "rankAtLap": 1
+        },
+        {
+          "lapNumber": 2,
+          "lapTimeSec": 422,
+          "cumulativeTimeSec": 873.4,
+          "rankAtLap": 1
+        },
+        {
+          "lapNumber": 3,
+          "lapTimeSec": 409.1,
+          "cumulativeTimeSec": 1282.5,
+          "rankAtLap": 1
+        }
+      ],
+      "dataQuality": "ok"
+    },
+    {
+      "riderId": "KNS-256-0081",
+      "name": "永田 奈々美",
+      "finalPosition": 2,
+      "status": "finished",
+      "laps": [
+        {
+          "lapNumber": 1,
+          "lapTimeSec": 498.3,
+          "cumulativeTimeSec": 498.3,
+          "rankAtLap": 2
+        },
+        {
+          "lapNumber": 2,
+          "lapTimeSec": 515.8,
+          "cumulativeTimeSec": 1014.1,
+          "rankAtLap": 2
+        }
+      ],
+      "dataQuality": "ok"
+    },
+    {
+      "riderId": "KNS-000-3052",
+      "name": "神谷 みを",
+      "finalPosition": 3,
+      "status": "finished",
+      "laps": [
+        {
+          "lapNumber": 1,
+          "lapTimeSec": 572.5,
+          "cumulativeTimeSec": 572.5,
+          "rankAtLap": 3
+        },
+        {
+          "lapNumber": 2,
+          "lapTimeSec": 540.3,
+          "cumulativeTimeSec": 1112.8,
+          "rankAtLap": 3
+        }
+      ],
+      "dataQuality": "ok"
+    }
+  ]
+}
