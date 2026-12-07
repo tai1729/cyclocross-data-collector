@@ -1,0 +1,94 @@
+{
+  "raceId": "29503",
+  "raceName": "2026-12-05 2026 宇都宮シクロクロス Day1（宇都宮クロス）",
+  "category": "WE2+3",
+  "updatedAt": "2026-12-07T03:02:02.844Z",
+  "raceLapNumbers": [
+    1,
+    2,
+    3
+  ],
+  "riders": [
+    {
+      "riderId": "TCX-000-2025",
+      "name": "林口 ゆきえ",
+      "finalPosition": 1,
+      "status": "finished",
+      "laps": [
+        {
+          "lapNumber": 1,
+          "lapTimeSec": 513.3,
+          "cumulativeTimeSec": 513.3,
+          "rankAtLap": 1
+        },
+        {
+          "lapNumber": 2,
+          "lapTimeSec": 419.3,
+          "cumulativeTimeSec": 932.6,
+          "rankAtLap": 1
+        },
+        {
+          "lapNumber": 3,
+          "lapTimeSec": 424.7,
+          "cumulativeTimeSec": 1357.3,
+          "rankAtLap": 1
+        }
+      ],
+      "dataQuality": "ok"
+    },
+    {
+      "riderId": "CXK-212-0083",
+      "name": "齋藤 古都美",
+      "finalPosition": 2,
+      "status": "finished",
+      "laps": [
+        {
+          "lapNumber": 1,
+          "lapTimeSec": 541.1,
+          "cumulativeTimeSec": 541.1,
+          "rankAtLap": 2
+        },
+        {
+          "lapNumber": 2,
+          "lapTimeSec": 449.3,
+          "cumulativeTimeSec": 990.4,
+          "rankAtLap": 2
+        },
+        {
+          "lapNumber": 3,
+          "lapTimeSec": 455.2,
+          "cumulativeTimeSec": 1445.6,
+          "rankAtLap": 2
+        }
+      ],
+      "dataQuality": "ok"
+    },
+    {
+      "riderId": "CXK-256-0051",
+      "name": "加藤 音乃",
+      "finalPosition": 3,
+      "status": "finished",
+      "laps": [
+        {
+          "lapNumber": 1,
+          "lapTimeSec": 549.2,
+          "cumulativeTimeSec": 549.2,
+          "rankAtLap": 3
+        },
+        {
+          "lapNumber": 2,
+          "lapTimeSec": 461.3,
+          "cumulativeTimeSec": 1010.5,
+          "rankAtLap": 3
+        },
+        {
+          "lapNumber": 3,
+          "lapTimeSec": 472.4,
+          "cumulativeTimeSec": 1482.9,
+          "rankAtLap": 3
+        }
+      ],
+      "dataQuality": "ok"
+    }
+  ]
+}

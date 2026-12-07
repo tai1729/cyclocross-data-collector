@@ -3,13 +3,13 @@
   "source": "https://data.cyclocross.jp",
   "counts": {
     "seasons": 10,
-    "events": 606,
-    "races": 9132,
-    "resultRowsAvailable": 164610,
-    "lapEnabledRaces": 8588,
+    "events": 607,
+    "races": 9146,
+    "resultRowsAvailable": 164691,
+    "lapEnabledRaces": 8601,
     "resultOnlyRaces": 393,
-    "unavailableRaces": 151,
-    "indexedRiders": 11637
+    "unavailableRaces": 152,
+    "indexedRiders": 11640
   },
   "events": [
     {
@@ -630,6 +630,150 @@
           "lapDataAvailability": "unavailable",
           "resultRows": 0,
           "lapRecords": 0
+        }
+      ]
+    },
+    {
+      "meetId": "UCX-267-005",
+      "season": "2026-27",
+      "meetDate": "2026-12-05",
+      "series": "宇都宮",
+      "meetName": "2026 宇都宮シクロクロス Day1",
+      "categories": [
+        {
+          "raceId": "29503",
+          "name": "WE2+3",
+          "order": 0,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 3,
+          "lapRecords": 9
+        },
+        {
+          "raceId": "29506",
+          "name": "MM35",
+          "order": 1,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 4,
+          "lapRecords": 14
+        },
+        {
+          "raceId": "29507",
+          "name": "MM40",
+          "order": 2,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 7,
+          "lapRecords": 27
+        },
+        {
+          "raceId": "29508",
+          "name": "MM45",
+          "order": 3,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 5,
+          "lapRecords": 19
+        },
+        {
+          "raceId": "29509",
+          "name": "MM50",
+          "order": 4,
+          "resultAvailability": "unavailable",
+          "lapDataAvailability": "unavailable",
+          "resultRows": 0,
+          "lapRecords": 0
+        },
+        {
+          "raceId": "29510",
+          "name": "MM55",
+          "order": 5,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 22,
+          "lapRecords": 88
+        },
+        {
+          "raceId": "29514",
+          "name": "MM60",
+          "order": 6,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 8,
+          "lapRecords": 24,
+          "excludedRowsByStatus": {
+            "DNS": 1
+          }
+        },
+        {
+          "raceId": "29515",
+          "name": "MM65",
+          "order": 7,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 5,
+          "lapRecords": 15
+        },
+        {
+          "raceId": "29502",
+          "name": "WM",
+          "order": 8,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 3,
+          "lapRecords": 8
+        },
+        {
+          "raceId": "29505",
+          "name": "MU17",
+          "order": 9,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 5,
+          "lapRecords": 19,
+          "excludedRowsByStatus": {
+            "DNS": 1
+          }
+        },
+        {
+          "raceId": "29504",
+          "name": "MU15",
+          "order": 10,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 7,
+          "lapRecords": 28,
+          "excludedRowsByStatus": {
+            "DNS": 1
+          }
+        },
+        {
+          "raceId": "29513",
+          "name": "CK3",
+          "order": 11,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 6,
+          "lapRecords": 52
+        },
+        {
+          "raceId": "29512",
+          "name": "CK2",
+          "order": 12,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 2,
+          "lapRecords": 14
+        },
+        {
+          "raceId": "29511",
+          "name": "CK1",
+          "order": 13,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 4,
+          "lapRecords": 26
         }
       ]
     },

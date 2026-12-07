@@ -1,0 +1,119 @@
+{
+  "raceId": "29512",
+  "raceName": "2026-12-05 2026 宇都宮シクロクロス Day1（宇都宮クロス）",
+  "category": "CK2",
+  "updatedAt": "2026-12-07T03:02:05.876Z",
+  "raceLapNumbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "riders": [
+    {
+      "riderId": "CXK-267-0022",
+      "name": "栗田 陽向",
+      "finalPosition": 1,
+      "status": "finished",
+      "laps": [
+        {
+          "lapNumber": 1,
+          "lapTimeSec": 261,
+          "cumulativeTimeSec": 261,
+          "rankAtLap": 1
+        },
+        {
+          "lapNumber": 2,
+          "lapTimeSec": 163.3,
+          "cumulativeTimeSec": 424.3,
+          "rankAtLap": 2
+        },
+        {
+          "lapNumber": 3,
+          "lapTimeSec": 164.3,
+          "cumulativeTimeSec": 588.6,
+          "rankAtLap": 1
+        },
+        {
+          "lapNumber": 4,
+          "lapTimeSec": 170,
+          "cumulativeTimeSec": 758.6,
+          "rankAtLap": 1
+        },
+        {
+          "lapNumber": 5,
+          "lapTimeSec": 176,
+          "cumulativeTimeSec": 934.6,
+          "rankAtLap": 1
+        },
+        {
+          "lapNumber": 6,
+          "lapTimeSec": 170.9,
+          "cumulativeTimeSec": 1105.5,
+          "rankAtLap": 1
+        },
+        {
+          "lapNumber": 7,
+          "lapTimeSec": 145.1,
+          "cumulativeTimeSec": 1250.6,
+          "rankAtLap": 1
+        }
+      ],
+      "dataQuality": "ok"
+    },
+    {
+      "riderId": "MDX-267-0080",
+      "name": "中島 朝翔",
+      "finalPosition": 2,
+      "status": "finished",
+      "laps": [
+        {
+          "lapNumber": 1,
+          "lapTimeSec": 261.8,
+          "cumulativeTimeSec": 261.8,
+          "rankAtLap": 2
+        },
+        {
+          "lapNumber": 2,
+          "lapTimeSec": 162.4,
+          "cumulativeTimeSec": 424.2,
+          "rankAtLap": 1
+        },
+        {
+          "lapNumber": 3,
+          "lapTimeSec": 165,
+          "cumulativeTimeSec": 589.2,
+          "rankAtLap": 2
+        },
+        {
+          "lapNumber": 4,
+          "lapTimeSec": 170.1,
+          "cumulativeTimeSec": 759.3,
+          "rankAtLap": 2
+        },
+        {
+          "lapNumber": 5,
+          "lapTimeSec": 175.8,
+          "cumulativeTimeSec": 935.1,
+          "rankAtLap": 2
+        },
+        {
+          "lapNumber": 6,
+          "lapTimeSec": 171.1,
+          "cumulativeTimeSec": 1106.2,
+          "rankAtLap": 2
+        },
+        {
+          "lapNumber": 7,
+          "lapTimeSec": 148,
+          "cumulativeTimeSec": 1254.2,
+          "rankAtLap": 2
+        }
+      ],
+      "dataQuality": "ok"
+    }
+  ]
+}
