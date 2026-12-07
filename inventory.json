@@ -5,10 +5,10 @@
     "seasons": 10,
     "events": 607,
     "races": 9146,
-    "resultRowsAvailable": 164691,
-    "lapEnabledRaces": 8601,
+    "resultRowsAvailable": 164705,
+    "lapEnabledRaces": 8602,
     "resultOnlyRaces": 393,
-    "unavailableRaces": 152,
+    "unavailableRaces": 151,
     "indexedRiders": 11640
   },
   "events": [
@@ -680,10 +680,10 @@
           "raceId": "29509",
           "name": "MM50",
           "order": 4,
-          "resultAvailability": "unavailable",
-          "lapDataAvailability": "unavailable",
-          "resultRows": 0,
-          "lapRecords": 0
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 14,
+          "lapRecords": 55
         },
         {
           "raceId": "29510",
