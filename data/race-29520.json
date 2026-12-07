@@ -1,0 +1,40 @@
+{
+  "raceId": "29520",
+  "raceName": "2026-12-06 2026 宇都宮シクロクロス Day2（宇都宮クロス）",
+  "category": "WU15",
+  "updatedAt": "2026-12-07T09:02:40.441Z",
+  "raceLapNumbers": [
+    1,
+    2,
+    3
+  ],
+  "riders": [
+    {
+      "riderId": "CXK-190-0063",
+      "name": "飯島 花怜",
+      "finalPosition": 1,
+      "status": "finished",
+      "laps": [
+        {
+          "lapNumber": 1,
+          "lapTimeSec": 685,
+          "cumulativeTimeSec": 685,
+          "rankAtLap": 1
+        },
+        {
+          "lapNumber": 2,
+          "lapTimeSec": 554,
+          "cumulativeTimeSec": 1239,
+          "rankAtLap": 1
+        },
+        {
+          "lapNumber": 3,
+          "lapTimeSec": 551,
+          "cumulativeTimeSec": 1790,
+          "rankAtLap": 1
+        }
+      ],
+      "dataQuality": "ok"
+    }
+  ]
+}

@@ -3,13 +3,13 @@
   "source": "https://data.cyclocross.jp",
   "counts": {
     "seasons": 10,
-    "events": 607,
-    "races": 9146,
-    "resultRowsAvailable": 164705,
-    "lapEnabledRaces": 8602,
+    "events": 608,
+    "races": 9154,
+    "resultRowsAvailable": 164933,
+    "lapEnabledRaces": 8610,
     "resultOnlyRaces": 393,
     "unavailableRaces": 151,
-    "indexedRiders": 11640
+    "indexedRiders": 11643
   },
   "events": [
     {
@@ -513,6 +513,102 @@
           "excludedRowsByStatus": {
             "DNS": 2
           }
+        }
+      ]
+    },
+    {
+      "meetId": "UCX-267-006",
+      "season": "2026-27",
+      "meetDate": "2026-12-06",
+      "series": "宇都宮",
+      "meetName": "2026 宇都宮シクロクロス Day2",
+      "categories": [
+        {
+          "raceId": "29524",
+          "name": "UCI-Men Elite",
+          "order": 0,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 82,
+          "lapRecords": 346,
+          "excludedRowsByStatus": {
+            "DNS": 11
+          }
+        },
+        {
+          "raceId": "29523",
+          "name": "UCI-Women Elite",
+          "order": 1,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 17,
+          "lapRecords": 70,
+          "excludedRowsByStatus": {
+            "DNS": 1
+          }
+        },
+        {
+          "raceId": "29522",
+          "name": "UCI-Men Junior",
+          "order": 2,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 9,
+          "lapRecords": 43
+        },
+        {
+          "raceId": "29518",
+          "name": "ME2",
+          "order": 3,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 41,
+          "lapRecords": 164,
+          "excludedRowsByStatus": {
+            "DNS": 5
+          }
+        },
+        {
+          "raceId": "29517",
+          "name": "ME3",
+          "order": 4,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 34,
+          "lapRecords": 102,
+          "excludedRowsByStatus": {
+            "DNS": 3
+          }
+        },
+        {
+          "raceId": "29521",
+          "name": "ME4",
+          "order": 5,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 43,
+          "lapRecords": 126,
+          "excludedRowsByStatus": {
+            "DNS": 4
+          }
+        },
+        {
+          "raceId": "29519",
+          "name": "WU17",
+          "order": 6,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 1,
+          "lapRecords": 3
+        },
+        {
+          "raceId": "29520",
+          "name": "WU15",
+          "order": 7,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 1,
+          "lapRecords": 3
         }
       ]
     },
