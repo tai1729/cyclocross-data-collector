@@ -3,15 +3,153 @@
   "source": "https://data.cyclocross.jp",
   "counts": {
     "seasons": 10,
-    "events": 608,
-    "races": 9154,
-    "resultRowsAvailable": 164933,
-    "lapEnabledRaces": 8610,
+    "events": 609,
+    "races": 9166,
+    "resultRowsAvailable": 165096,
+    "lapEnabledRaces": 8622,
     "resultOnlyRaces": 393,
     "unavailableRaces": 151,
-    "indexedRiders": 11643
+    "indexedRiders": 11645
   },
   "events": [
+    {
+      "meetId": "JPN-267-001",
+      "season": "2026-27",
+      "meetDate": "2026-12-12",
+      "series": "全日本",
+      "meetName": "第32回 全日本自転車競技選手権大会 シクロクロス 東北・亘理(土曜)",
+      "categories": [
+        {
+          "raceId": "29561",
+          "name": "MM35",
+          "order": 0,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 9,
+          "lapRecords": 26
+        },
+        {
+          "raceId": "29562",
+          "name": "MM40",
+          "order": 1,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 16,
+          "lapRecords": 48
+        },
+        {
+          "raceId": "29563",
+          "name": "MM45",
+          "order": 2,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 14,
+          "lapRecords": 41,
+          "excludedRowsByStatus": {
+            "DNS": 1
+          }
+        },
+        {
+          "raceId": "29560",
+          "name": "MM50",
+          "order": 3,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 25,
+          "lapRecords": 89,
+          "excludedRowsByStatus": {
+            "DNS": 3
+          }
+        },
+        {
+          "raceId": "29559",
+          "name": "MM55",
+          "order": 4,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 36,
+          "lapRecords": 108,
+          "excludedRowsByStatus": {
+            "DNS": 1
+          }
+        },
+        {
+          "raceId": "29553",
+          "name": "MM60",
+          "order": 5,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 21,
+          "lapRecords": 58,
+          "excludedRowsByStatus": {
+            "DNS": 1
+          }
+        },
+        {
+          "raceId": "29554",
+          "name": "MM65",
+          "order": 6,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 11,
+          "lapRecords": 32,
+          "excludedRowsByStatus": {
+            "DNS": 1
+          }
+        },
+        {
+          "raceId": "29555",
+          "name": "MM70",
+          "order": 7,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 1,
+          "lapRecords": 2,
+          "excludedRowsByStatus": {
+            "DNS": 1
+          }
+        },
+        {
+          "raceId": "29556",
+          "name": "MM75",
+          "order": 8,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 1,
+          "lapRecords": 2
+        },
+        {
+          "raceId": "29557",
+          "name": "WM35",
+          "order": 9,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 3,
+          "lapRecords": 6
+        },
+        {
+          "raceId": "29558",
+          "name": "WM50",
+          "order": 10,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 4,
+          "lapRecords": 6
+        },
+        {
+          "raceId": "29564",
+          "name": "Single Speed Men",
+          "order": 11,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 22,
+          "lapRecords": 66,
+          "excludedRowsByStatus": {
+            "DNS": 2
+          }
+        }
+      ]
+    },
     {
       "meetId": "KNS-267-005",
       "season": "2026-27",

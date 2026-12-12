@@ -1,0 +1,36 @@
+{
+  "raceId": "29555",
+  "raceName": "2026-12-12 第32回 全日本自転車競技選手権大会 シクロクロス 東北・亘理(土曜)  （全日本選手権）",
+  "category": "MM70",
+  "updatedAt": "2026-12-12T06:02:12.973Z",
+  "raceLapNumbers": [
+    1,
+    2
+  ],
+  "excludedRowsByStatus": {
+    "DNS": 1
+  },
+  "riders": [
+    {
+      "riderId": "CCM-000-7132",
+      "name": "安西 勉",
+      "finalPosition": 1,
+      "status": "finished",
+      "laps": [
+        {
+          "lapNumber": 1,
+          "lapTimeSec": 1049.1,
+          "cumulativeTimeSec": 1049.1,
+          "rankAtLap": 1
+        },
+        {
+          "lapNumber": 2,
+          "lapTimeSec": 1095.1,
+          "cumulativeTimeSec": 2144.2,
+          "rankAtLap": 1
+        }
+      ],
+      "dataQuality": "ok"
+    }
+  ]
+}

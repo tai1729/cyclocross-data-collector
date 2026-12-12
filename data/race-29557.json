@@ -1,0 +1,75 @@
+{
+  "raceId": "29557",
+  "raceName": "2026-12-12 第32回 全日本自転車競技選手権大会 シクロクロス 東北・亘理(土曜)  （全日本選手権）",
+  "category": "WM35",
+  "updatedAt": "2026-12-12T06:02:13.411Z",
+  "raceLapNumbers": [
+    1,
+    2
+  ],
+  "riders": [
+    {
+      "riderId": "XTK-000-1501",
+      "name": "西山 みゆき",
+      "finalPosition": 1,
+      "status": "finished",
+      "laps": [
+        {
+          "lapNumber": 1,
+          "lapTimeSec": 843.5,
+          "cumulativeTimeSec": 843.5,
+          "rankAtLap": 1
+        },
+        {
+          "lapNumber": 2,
+          "lapTimeSec": 867,
+          "cumulativeTimeSec": 1710.5,
+          "rankAtLap": 1
+        }
+      ],
+      "dataQuality": "ok"
+    },
+    {
+      "riderId": "CHB-178-0041",
+      "name": "小林 慧美",
+      "finalPosition": 2,
+      "status": "finished",
+      "laps": [
+        {
+          "lapNumber": 1,
+          "lapTimeSec": 1003.1,
+          "cumulativeTimeSec": 1003.1,
+          "rankAtLap": 2
+        },
+        {
+          "lapNumber": 2,
+          "lapTimeSec": 972.7,
+          "cumulativeTimeSec": 1975.8,
+          "rankAtLap": 2
+        }
+      ],
+      "dataQuality": "ok"
+    },
+    {
+      "riderId": "TCX-267-0013",
+      "name": "神田 たか子",
+      "finalPosition": 3,
+      "status": "finished",
+      "laps": [
+        {
+          "lapNumber": 1,
+          "lapTimeSec": 1278.7,
+          "cumulativeTimeSec": 1278.7,
+          "rankAtLap": 3
+        },
+        {
+          "lapNumber": 2,
+          "lapTimeSec": 1315.3,
+          "cumulativeTimeSec": 2594,
+          "rankAtLap": 3
+        }
+      ],
+      "dataQuality": "ok"
+    }
+  ]
+}
