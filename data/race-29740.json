@@ -1,0 +1,70 @@
+{
+  "raceId": "29740",
+  "raceName": "2026-12-20 シクロクロスミーティングシリーズ　シーズン2026-2027　第8戦南信州（信州クロス）",
+  "category": "CK3",
+  "updatedAt": "2026-12-20T14:02:12.889Z",
+  "raceLapNumbers": [
+    1,
+    2,
+    3
+  ],
+  "excludedRowsByStatus": {
+    "DNS": 1
+  },
+  "riders": [
+    {
+      "riderId": "CCM-223-0075",
+      "name": "小林 佳楓",
+      "finalPosition": 1,
+      "status": "finished",
+      "laps": [
+        {
+          "lapNumber": 1,
+          "lapTimeSec": 113.4,
+          "cumulativeTimeSec": 113.4,
+          "rankAtLap": 2
+        },
+        {
+          "lapNumber": 2,
+          "lapTimeSec": 87.9,
+          "cumulativeTimeSec": 201.3,
+          "rankAtLap": 1
+        },
+        {
+          "lapNumber": 3,
+          "lapTimeSec": 79.6,
+          "cumulativeTimeSec": 280.9,
+          "rankAtLap": 1
+        }
+      ],
+      "dataQuality": "ok"
+    },
+    {
+      "riderId": "CCM-212-0063",
+      "name": "伊藤 一馬",
+      "finalPosition": 2,
+      "status": "finished",
+      "laps": [
+        {
+          "lapNumber": 1,
+          "lapTimeSec": 108.5,
+          "cumulativeTimeSec": 108.5,
+          "rankAtLap": 1
+        },
+        {
+          "lapNumber": 2,
+          "lapTimeSec": 96,
+          "cumulativeTimeSec": 204.5,
+          "rankAtLap": 2
+        },
+        {
+          "lapNumber": 3,
+          "lapTimeSec": 104.8,
+          "cumulativeTimeSec": 309.3,
+          "rankAtLap": 2
+        }
+      ],
+      "dataQuality": "ok"
+    }
+  ]
+}
