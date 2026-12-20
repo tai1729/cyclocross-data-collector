@@ -1,0 +1,43 @@
+{
+  "raceId": "29685",
+  "raceName": "2026-12-20 関西シクロクロス 第6戦 信太山（関西クロス）",
+  "category": "A70-74",
+  "updatedAt": "2026-12-20T08:02:07.721Z",
+  "raceLapNumbers": [
+    1,
+    2,
+    3
+  ],
+  "excludedRowsByStatus": {
+    "DNS": 1
+  },
+  "riders": [
+    {
+      "riderId": "KNS-156-0077",
+      "name": "大永 徳彦",
+      "finalPosition": 1,
+      "status": "finished",
+      "laps": [
+        {
+          "lapNumber": 1,
+          "lapTimeSec": 319.8,
+          "cumulativeTimeSec": 319.8,
+          "rankAtLap": 1
+        },
+        {
+          "lapNumber": 2,
+          "lapTimeSec": 436.4,
+          "cumulativeTimeSec": 756.2,
+          "rankAtLap": 1
+        },
+        {
+          "lapNumber": 3,
+          "lapTimeSec": 432.2,
+          "cumulativeTimeSec": 1188.4,
+          "rankAtLap": 1
+        }
+      ],
+      "dataQuality": "ok"
+    }
+  ]
+}

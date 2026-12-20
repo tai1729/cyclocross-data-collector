@@ -3,13 +3,13 @@
   "source": "https://data.cyclocross.jp",
   "counts": {
     "seasons": 10,
-    "events": 611,
-    "races": 9192,
-    "resultRowsAvailable": 165360,
-    "lapEnabledRaces": 8648,
+    "events": 612,
+    "races": 9216,
+    "resultRowsAvailable": 165881,
+    "lapEnabledRaces": 8672,
     "resultOnlyRaces": 393,
     "unavailableRaces": 151,
-    "indexedRiders": 11651
+    "indexedRiders": 11660
   },
   "events": [
     {
@@ -198,6 +198,288 @@
           "lapDataAvailability": "enabled",
           "resultRows": 6,
           "lapRecords": 6
+        }
+      ]
+    },
+    {
+      "meetId": "KNS-267-006",
+      "season": "2026-27",
+      "meetDate": "2026-12-20",
+      "series": "関西",
+      "meetName": "関西シクロクロス 第6戦 信太山",
+      "categories": [
+        {
+          "raceId": "29690",
+          "name": "E1",
+          "order": 0,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 55,
+          "lapRecords": 386,
+          "excludedRowsByStatus": {
+            "DNS": 21
+          }
+        },
+        {
+          "raceId": "29693",
+          "name": "E2",
+          "order": 1,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 32,
+          "lapRecords": 156,
+          "excludedRowsByStatus": {
+            "DNS": 16
+          }
+        },
+        {
+          "raceId": "29671",
+          "name": "E3",
+          "order": 2,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 31,
+          "lapRecords": 122,
+          "excludedRowsByStatus": {
+            "DNS": 11
+          }
+        },
+        {
+          "raceId": "29688",
+          "name": "E4",
+          "order": 3,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 29,
+          "lapRecords": 112,
+          "excludedRowsByStatus": {
+            "DNS": 13
+          }
+        },
+        {
+          "raceId": "29691",
+          "name": "W1",
+          "order": 4,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 24,
+          "lapRecords": 104,
+          "excludedRowsByStatus": {
+            "DNS": 10
+          }
+        },
+        {
+          "raceId": "29673",
+          "name": "W2",
+          "order": 5,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 14,
+          "lapRecords": 42,
+          "excludedRowsByStatus": {
+            "DNS": 3
+          }
+        },
+        {
+          "raceId": "29687",
+          "name": "W3",
+          "order": 6,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 3,
+          "lapRecords": 10,
+          "excludedRowsByStatus": {
+            "DNS": 1
+          }
+        },
+        {
+          "raceId": "29670",
+          "name": "M1",
+          "order": 7,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 94,
+          "lapRecords": 461,
+          "excludedRowsByStatus": {
+            "DNS": 17
+          }
+        },
+        {
+          "raceId": "29674",
+          "name": "M2",
+          "order": 8,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 95,
+          "lapRecords": 280,
+          "excludedRowsByStatus": {
+            "DNS": 25
+          }
+        },
+        {
+          "raceId": "29672",
+          "name": "M3A",
+          "order": 9,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 39,
+          "lapRecords": 141,
+          "excludedRowsByStatus": {
+            "DNS": 25
+          }
+        },
+        {
+          "raceId": "29689",
+          "name": "M3B",
+          "order": 10,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 26,
+          "lapRecords": 91,
+          "excludedRowsByStatus": {
+            "DNS": 8
+          }
+        },
+        {
+          "raceId": "29682",
+          "name": "M4",
+          "order": 11,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 2,
+          "lapRecords": 8,
+          "excludedRowsByStatus": {
+            "DNS": 2
+          }
+        },
+        {
+          "raceId": "29683",
+          "name": "A60-64",
+          "order": 12,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 2,
+          "lapRecords": 8
+        },
+        {
+          "raceId": "29684",
+          "name": "A65-69",
+          "order": 13,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 4,
+          "lapRecords": 16,
+          "excludedRowsByStatus": {
+            "DNS": 2
+          }
+        },
+        {
+          "raceId": "29685",
+          "name": "A70-74",
+          "order": 14,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 1,
+          "lapRecords": 3,
+          "excludedRowsByStatus": {
+            "DNS": 1
+          }
+        },
+        {
+          "raceId": "29692",
+          "name": "J",
+          "order": 15,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 8,
+          "lapRecords": 40
+        },
+        {
+          "raceId": "29678",
+          "name": "U17",
+          "order": 16,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 4,
+          "lapRecords": 11,
+          "excludedRowsByStatus": {
+            "DNS": 2
+          }
+        },
+        {
+          "raceId": "29676",
+          "name": "WU17",
+          "order": 17,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 1,
+          "lapRecords": 2
+        },
+        {
+          "raceId": "29677",
+          "name": "U15",
+          "order": 18,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 9,
+          "lapRecords": 25,
+          "excludedRowsByStatus": {
+            "DNS": 2
+          }
+        },
+        {
+          "raceId": "29675",
+          "name": "WU15",
+          "order": 19,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 1,
+          "lapRecords": 3
+        },
+        {
+          "raceId": "29686",
+          "name": "CK3",
+          "order": 20,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 10,
+          "lapRecords": 40,
+          "excludedRowsByStatus": {
+            "DNS": 3
+          }
+        },
+        {
+          "raceId": "29679",
+          "name": "CK2",
+          "order": 21,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 17,
+          "lapRecords": 50,
+          "excludedRowsByStatus": {
+            "DNS": 10
+          }
+        },
+        {
+          "raceId": "29680",
+          "name": "CK1",
+          "order": 22,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 19,
+          "lapRecords": 48,
+          "excludedRowsByStatus": {
+            "DNS": 7
+          }
+        },
+        {
+          "raceId": "29681",
+          "name": "E5",
+          "order": 23,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 1,
+          "lapRecords": 4
         }
       ]
     },
