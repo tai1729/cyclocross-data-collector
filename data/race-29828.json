@@ -1,0 +1,50 @@
+{
+  "raceId": "29828",
+  "raceName": "2026-12-20 INAGI CROSS-13（シクロクロス東京）",
+  "category": "MU17",
+  "updatedAt": "2026-12-21T11:02:01.768Z",
+  "raceLapNumbers": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "excludedRowsByStatus": {
+    "DNS": 2
+  },
+  "riders": [
+    {
+      "riderId": "CHB-245-0060",
+      "name": "齋藤 洸",
+      "finalPosition": 1,
+      "status": "finished",
+      "laps": [
+        {
+          "lapNumber": 1,
+          "lapTimeSec": 436.4,
+          "cumulativeTimeSec": 436.4,
+          "rankAtLap": 1
+        },
+        {
+          "lapNumber": 2,
+          "lapTimeSec": 432.6,
+          "cumulativeTimeSec": 869,
+          "rankAtLap": 1
+        },
+        {
+          "lapNumber": 3,
+          "lapTimeSec": 451.1,
+          "cumulativeTimeSec": 1320.1,
+          "rankAtLap": 1
+        },
+        {
+          "lapNumber": 4,
+          "lapTimeSec": 441.2,
+          "cumulativeTimeSec": 1761.3,
+          "rankAtLap": 1
+        }
+      ],
+      "dataQuality": "ok"
+    }
+  ]
+}

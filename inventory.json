@@ -3,13 +3,13 @@
   "source": "https://data.cyclocross.jp",
   "counts": {
     "seasons": 10,
-    "events": 612,
-    "races": 9216,
-    "resultRowsAvailable": 165881,
-    "lapEnabledRaces": 8672,
+    "events": 613,
+    "races": 9241,
+    "resultRowsAvailable": 166214,
+    "lapEnabledRaces": 8697,
     "resultOnlyRaces": 393,
     "unavailableRaces": 151,
-    "indexedRiders": 11660
+    "indexedRiders": 11709
   },
   "events": [
     {
@@ -480,6 +480,285 @@
           "lapDataAvailability": "enabled",
           "resultRows": 1,
           "lapRecords": 4
+        }
+      ]
+    },
+    {
+      "meetId": "XTK-267-001",
+      "season": "2026-27",
+      "meetDate": "2026-12-20",
+      "series": "東京",
+      "meetName": "INAGI CROSS-13",
+      "categories": [
+        {
+          "raceId": "29830",
+          "name": "ME2",
+          "order": 0,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 39,
+          "lapRecords": 189,
+          "excludedRowsByStatus": {
+            "DNS": 7
+          }
+        },
+        {
+          "raceId": "29826",
+          "name": "ME3",
+          "order": 1,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 46,
+          "lapRecords": 184,
+          "excludedRowsByStatus": {
+            "DNS": 11
+          }
+        },
+        {
+          "raceId": "29814",
+          "name": "ME4-A",
+          "order": 2,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 56,
+          "lapRecords": 218,
+          "excludedRowsByStatus": {
+            "DNS": 16
+          }
+        },
+        {
+          "raceId": "29815",
+          "name": "ME4-B",
+          "order": 3,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 56,
+          "lapRecords": 219,
+          "excludedRowsByStatus": {
+            "DNS": 15
+          }
+        },
+        {
+          "raceId": "29822",
+          "name": "WE2+WE3",
+          "order": 4,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 12,
+          "lapRecords": 45,
+          "excludedRowsByStatus": {
+            "DNS": 7
+          }
+        },
+        {
+          "raceId": "29827",
+          "name": "MM35",
+          "order": 5,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 3,
+          "lapRecords": 12,
+          "excludedRowsByStatus": {
+            "DNS": 2
+          }
+        },
+        {
+          "raceId": "29816",
+          "name": "MM40",
+          "order": 6,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 8,
+          "lapRecords": 24
+        },
+        {
+          "raceId": "29817",
+          "name": "MM45",
+          "order": 7,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 8,
+          "lapRecords": 28
+        },
+        {
+          "raceId": "29818",
+          "name": "MM50",
+          "order": 8,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 7,
+          "lapRecords": 11
+        },
+        {
+          "raceId": "29819",
+          "name": "MM55",
+          "order": 9,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 12,
+          "lapRecords": 34
+        },
+        {
+          "raceId": "29820",
+          "name": "MM60",
+          "order": 10,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 10,
+          "lapRecords": 39,
+          "excludedRowsByStatus": {
+            "DNS": 1
+          }
+        },
+        {
+          "raceId": "29821",
+          "name": "MM65",
+          "order": 11,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 5,
+          "lapRecords": 20,
+          "excludedRowsByStatus": {
+            "DNS": 1
+          }
+        },
+        {
+          "raceId": "29825",
+          "name": "WM",
+          "order": 12,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 2,
+          "lapRecords": 8,
+          "excludedRowsByStatus": {
+            "DNS": 2
+          }
+        },
+        {
+          "raceId": "29831",
+          "name": "MJ",
+          "order": 13,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 2,
+          "lapRecords": 10
+        },
+        {
+          "raceId": "29823",
+          "name": "WJ",
+          "order": 14,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 1,
+          "lapRecords": 4
+        },
+        {
+          "raceId": "29828",
+          "name": "MU17",
+          "order": 15,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 1,
+          "lapRecords": 4,
+          "excludedRowsByStatus": {
+            "DNS": 2
+          }
+        },
+        {
+          "raceId": "29829",
+          "name": "MU15",
+          "order": 16,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 6,
+          "lapRecords": 23
+        },
+        {
+          "raceId": "29824",
+          "name": "WU15",
+          "order": 17,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 1,
+          "lapRecords": 4
+        },
+        {
+          "raceId": "29837",
+          "name": "CK3",
+          "order": 18,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 8,
+          "lapRecords": 22
+        },
+        {
+          "raceId": "29836",
+          "name": "CK2",
+          "order": 19,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 8,
+          "lapRecords": 22,
+          "excludedRowsByStatus": {
+            "DNS": 2
+          }
+        },
+        {
+          "raceId": "29835",
+          "name": "CK1",
+          "order": 20,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 11,
+          "lapRecords": 24,
+          "excludedRowsByStatus": {
+            "DNS": 6
+          }
+        },
+        {
+          "raceId": "29832",
+          "name": "CX最速店長",
+          "order": 21,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 6,
+          "lapRecords": 23,
+          "excludedRowsByStatus": {
+            "DNS": 3
+          }
+        },
+        {
+          "raceId": "29834",
+          "name": "CX最速社長",
+          "order": 22,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 12,
+          "lapRecords": 42
+        },
+        {
+          "raceId": "29833",
+          "name": "オープンクラス",
+          "order": 23,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 4,
+          "lapRecords": 16,
+          "excludedRowsByStatus": {
+            "DNS": 3
+          }
+        },
+        {
+          "raceId": "29838",
+          "name": "超初心者クラス",
+          "order": 24,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 9,
+          "lapRecords": 30,
+          "excludedRowsByStatus": {
+            "DNS": 5
+          }
         }
       ]
     },

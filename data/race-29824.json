@@ -1,0 +1,47 @@
+{
+  "raceId": "29824",
+  "raceName": "2026-12-20 INAGI CROSS-13（シクロクロス東京）",
+  "category": "WU15",
+  "updatedAt": "2026-12-21T11:02:00.646Z",
+  "raceLapNumbers": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "riders": [
+    {
+      "riderId": "XTK-201-0024",
+      "name": "奥山 真彩",
+      "finalPosition": 1,
+      "status": "finished",
+      "laps": [
+        {
+          "lapNumber": 1,
+          "lapTimeSec": 483.5,
+          "cumulativeTimeSec": 483.5,
+          "rankAtLap": 1
+        },
+        {
+          "lapNumber": 2,
+          "lapTimeSec": 453.8,
+          "cumulativeTimeSec": 937.3,
+          "rankAtLap": 1
+        },
+        {
+          "lapNumber": 3,
+          "lapTimeSec": 437.3,
+          "cumulativeTimeSec": 1374.6,
+          "rankAtLap": 1
+        },
+        {
+          "lapNumber": 4,
+          "lapTimeSec": 450.4,
+          "cumulativeTimeSec": 1825,
+          "rankAtLap": 1
+        }
+      ],
+      "dataQuality": "ok"
+    }
+  ]
+}
