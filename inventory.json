@@ -5,10 +5,10 @@
     "seasons": 10,
     "events": 614,
     "races": 9260,
-    "resultRowsAvailable": 166432,
-    "lapEnabledRaces": 8713,
+    "resultRowsAvailable": 166461,
+    "lapEnabledRaces": 8714,
     "resultOnlyRaces": 393,
-    "unavailableRaces": 154,
+    "unavailableRaces": 153,
     "indexedRiders": 11719
   },
   "events": [
@@ -23,10 +23,13 @@
           "raceId": "29893",
           "name": "ME1",
           "order": 0,
-          "resultAvailability": "unavailable",
-          "lapDataAvailability": "unavailable",
-          "resultRows": 0,
-          "lapRecords": 0
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 29,
+          "lapRecords": 251,
+          "excludedRowsByStatus": {
+            "DNS": 1
+          }
         },
         {
           "raceId": "29894",
