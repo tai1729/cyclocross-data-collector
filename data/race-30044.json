@@ -1,0 +1,94 @@
+{
+  "raceId": "30044",
+  "raceName": "2026-12-27 関西シクロクロス 第7戦 御坊（関西クロス）",
+  "category": "E5",
+  "updatedAt": "2026-12-27T08:02:06.519Z",
+  "raceLapNumbers": [
+    1,
+    2,
+    3
+  ],
+  "riders": [
+    {
+      "riderId": "KNS-267-0110",
+      "name": "西川 大輔",
+      "finalPosition": 1,
+      "status": "finished",
+      "laps": [
+        {
+          "lapNumber": 1,
+          "lapTimeSec": 327.2,
+          "cumulativeTimeSec": 327.2,
+          "rankAtLap": 1
+        },
+        {
+          "lapNumber": 2,
+          "lapTimeSec": 311.5,
+          "cumulativeTimeSec": 638.7,
+          "rankAtLap": 1
+        },
+        {
+          "lapNumber": 3,
+          "lapTimeSec": 297.4,
+          "cumulativeTimeSec": 936.1,
+          "rankAtLap": 1
+        }
+      ],
+      "dataQuality": "ok"
+    },
+    {
+      "riderId": "KNS-267-0109",
+      "name": "深瀬 龍",
+      "finalPosition": 2,
+      "status": "finished",
+      "laps": [
+        {
+          "lapNumber": 1,
+          "lapTimeSec": 337.5,
+          "cumulativeTimeSec": 337.5,
+          "rankAtLap": 2
+        },
+        {
+          "lapNumber": 2,
+          "lapTimeSec": 320.4,
+          "cumulativeTimeSec": 657.9,
+          "rankAtLap": 2
+        },
+        {
+          "lapNumber": 3,
+          "lapTimeSec": 306.2,
+          "cumulativeTimeSec": 964.1,
+          "rankAtLap": 2
+        }
+      ],
+      "dataQuality": "ok"
+    },
+    {
+      "riderId": "KNS-267-0111",
+      "name": "村上 阿槻",
+      "finalPosition": 3,
+      "status": "finished",
+      "laps": [
+        {
+          "lapNumber": 1,
+          "lapTimeSec": 376.6,
+          "cumulativeTimeSec": 376.6,
+          "rankAtLap": 3
+        },
+        {
+          "lapNumber": 2,
+          "lapTimeSec": 396,
+          "cumulativeTimeSec": 772.6,
+          "rankAtLap": 3
+        },
+        {
+          "lapNumber": 3,
+          "lapTimeSec": 385.1,
+          "cumulativeTimeSec": 1157.7,
+          "rankAtLap": 3
+        }
+      ],
+      "dataQuality": "ok"
+    }
+  ]
+}

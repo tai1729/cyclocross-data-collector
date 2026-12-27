@@ -1,0 +1,70 @@
+{
+  "raceId": "30045",
+  "raceName": "2026-12-27 関西シクロクロス 第7戦 御坊（関西クロス）",
+  "category": "M4",
+  "updatedAt": "2026-12-27T08:02:07.006Z",
+  "raceLapNumbers": [
+    1,
+    2,
+    3
+  ],
+  "excludedRowsByStatus": {
+    "DNS": 1
+  },
+  "riders": [
+    {
+      "riderId": "KNS-267-0112",
+      "name": "尾尻 真吾",
+      "finalPosition": 1,
+      "status": "finished",
+      "laps": [
+        {
+          "lapNumber": 1,
+          "lapTimeSec": 368.7,
+          "cumulativeTimeSec": 368.7,
+          "rankAtLap": 1
+        },
+        {
+          "lapNumber": 2,
+          "lapTimeSec": 357,
+          "cumulativeTimeSec": 725.7,
+          "rankAtLap": 1
+        },
+        {
+          "lapNumber": 3,
+          "lapTimeSec": 360.6,
+          "cumulativeTimeSec": 1086.3,
+          "rankAtLap": 1
+        }
+      ],
+      "dataQuality": "ok"
+    },
+    {
+      "riderId": "KNS-000-4706",
+      "name": "木下 貴之",
+      "finalPosition": 2,
+      "status": "finished",
+      "laps": [
+        {
+          "lapNumber": 1,
+          "lapTimeSec": 370.5,
+          "cumulativeTimeSec": 370.5,
+          "rankAtLap": 2
+        },
+        {
+          "lapNumber": 2,
+          "lapTimeSec": 365.2,
+          "cumulativeTimeSec": 735.7,
+          "rankAtLap": 2
+        },
+        {
+          "lapNumber": 3,
+          "lapTimeSec": 362,
+          "cumulativeTimeSec": 1097.7,
+          "rankAtLap": 2
+        }
+      ],
+      "dataQuality": "ok"
+    }
+  ]
+}

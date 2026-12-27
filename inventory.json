@@ -3,15 +3,231 @@
   "source": "https://data.cyclocross.jp",
   "counts": {
     "seasons": 10,
-    "events": 614,
-    "races": 9260,
-    "resultRowsAvailable": 166540,
-    "lapEnabledRaces": 8716,
+    "events": 615,
+    "races": 9278,
+    "resultRowsAvailable": 166845,
+    "lapEnabledRaces": 8734,
     "resultOnlyRaces": 393,
     "unavailableRaces": 151,
-    "indexedRiders": 11719
+    "indexedRiders": 11727
   },
   "events": [
+    {
+      "meetId": "KNS-267-007",
+      "season": "2026-27",
+      "meetDate": "2026-12-27",
+      "series": "関西",
+      "meetName": "関西シクロクロス 第7戦 御坊",
+      "categories": [
+        {
+          "raceId": "30052",
+          "name": "E1",
+          "order": 0,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 53,
+          "lapRecords": 396,
+          "excludedRowsByStatus": {
+            "DNS": 18
+          }
+        },
+        {
+          "raceId": "30055",
+          "name": "E2",
+          "order": 1,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 29,
+          "lapRecords": 142,
+          "excludedRowsByStatus": {
+            "DNS": 14
+          }
+        },
+        {
+          "raceId": "30027",
+          "name": "E3",
+          "order": 2,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 15,
+          "lapRecords": 60,
+          "excludedRowsByStatus": {
+            "DNS": 15
+          }
+        },
+        {
+          "raceId": "30050",
+          "name": "E4",
+          "order": 3,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 12,
+          "lapRecords": 36,
+          "excludedRowsByStatus": {
+            "DNS": 6
+          }
+        },
+        {
+          "raceId": "30053",
+          "name": "W1",
+          "order": 4,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 20,
+          "lapRecords": 94,
+          "excludedRowsByStatus": {
+            "DNS": 9
+          }
+        },
+        {
+          "raceId": "30029",
+          "name": "W2",
+          "order": 5,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 13,
+          "lapRecords": 39,
+          "excludedRowsByStatus": {
+            "DNS": 7
+          }
+        },
+        {
+          "raceId": "30049",
+          "name": "W3",
+          "order": 6,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 1,
+          "lapRecords": 2
+        },
+        {
+          "raceId": "30026",
+          "name": "M1",
+          "order": 7,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 66,
+          "lapRecords": 390,
+          "excludedRowsByStatus": {
+            "DNS": 29
+          }
+        },
+        {
+          "raceId": "30028",
+          "name": "M3A",
+          "order": 8,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 24,
+          "lapRecords": 85,
+          "excludedRowsByStatus": {
+            "DNS": 16
+          }
+        },
+        {
+          "raceId": "30051",
+          "name": "M3B",
+          "order": 9,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 21,
+          "lapRecords": 57,
+          "excludedRowsByStatus": {
+            "DNS": 5
+          }
+        },
+        {
+          "raceId": "30045",
+          "name": "M4",
+          "order": 10,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 2,
+          "lapRecords": 6,
+          "excludedRowsByStatus": {
+            "DNS": 1
+          }
+        },
+        {
+          "raceId": "30046",
+          "name": "A60-64",
+          "order": 11,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 1,
+          "lapRecords": 3,
+          "excludedRowsByStatus": {
+            "DNS": 3
+          }
+        },
+        {
+          "raceId": "30047",
+          "name": "A65-69",
+          "order": 12,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 3,
+          "lapRecords": 9,
+          "excludedRowsByStatus": {
+            "DNS": 2
+          }
+        },
+        {
+          "raceId": "30054",
+          "name": "J",
+          "order": 13,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 4,
+          "lapRecords": 20
+        },
+        {
+          "raceId": "30048",
+          "name": "CK3",
+          "order": 14,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 9,
+          "lapRecords": 27,
+          "excludedRowsByStatus": {
+            "DNS": 1
+          }
+        },
+        {
+          "raceId": "30036",
+          "name": "CK2",
+          "order": 15,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 13,
+          "lapRecords": 55,
+          "excludedRowsByStatus": {
+            "DNS": 7
+          }
+        },
+        {
+          "raceId": "30037",
+          "name": "CK1",
+          "order": 16,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 16,
+          "lapRecords": 54,
+          "excludedRowsByStatus": {
+            "DNS": 8
+          }
+        },
+        {
+          "raceId": "30044",
+          "name": "E5",
+          "order": 17,
+          "resultAvailability": "available",
+          "lapDataAvailability": "enabled",
+          "resultRows": 3,
+          "lapRecords": 9
+        }
+      ]
+    },
     {
       "meetId": "TKI-267-004",
       "season": "2026-27",

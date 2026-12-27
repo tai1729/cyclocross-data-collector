@@ -1,0 +1,43 @@
+{
+  "raceId": "30046",
+  "raceName": "2026-12-27 関西シクロクロス 第7戦 御坊（関西クロス）",
+  "category": "A60-64",
+  "updatedAt": "2026-12-27T08:02:07.012Z",
+  "raceLapNumbers": [
+    1,
+    2,
+    3
+  ],
+  "excludedRowsByStatus": {
+    "DNS": 3
+  },
+  "riders": [
+    {
+      "riderId": "KNS-000-1099",
+      "name": "坂田 秀貴",
+      "finalPosition": 1,
+      "status": "finished",
+      "laps": [
+        {
+          "lapNumber": 1,
+          "lapTimeSec": 333.8,
+          "cumulativeTimeSec": 333.8,
+          "rankAtLap": 1
+        },
+        {
+          "lapNumber": 2,
+          "lapTimeSec": 332.9,
+          "cumulativeTimeSec": 666.7,
+          "rankAtLap": 1
+        },
+        {
+          "lapNumber": 3,
+          "lapTimeSec": 318.7,
+          "cumulativeTimeSec": 985.4,
+          "rankAtLap": 1
+        }
+      ],
+      "dataQuality": "ok"
+    }
+  ]
+}
