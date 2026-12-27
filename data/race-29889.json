@@ -2,6 +2,112 @@
   "raceId": "29889",
   "raceName": "2026-12-27 東海シクロクロス 第3戦 岐阜県池田町南部公園（東海クロス）",
   "category": "MU15",
-  "updatedAt": "2026-12-27T01:02:07.099Z",
-  "riders": []
+  "updatedAt": "2026-12-27T04:01:56.131Z",
+  "raceLapNumbers": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "riders": [
+    {
+      "riderId": "TKI-212-0020",
+      "name": "葛谷 崇陽",
+      "finalPosition": 1,
+      "status": "finished",
+      "laps": [
+        {
+          "lapNumber": 1,
+          "lapTimeSec": 468,
+          "cumulativeTimeSec": 468,
+          "rankAtLap": 1
+        },
+        {
+          "lapNumber": 2,
+          "lapTimeSec": 478,
+          "cumulativeTimeSec": 946,
+          "rankAtLap": 1
+        },
+        {
+          "lapNumber": 3,
+          "lapTimeSec": 472,
+          "cumulativeTimeSec": 1418,
+          "rankAtLap": 1
+        },
+        {
+          "lapNumber": 4,
+          "lapTimeSec": 470,
+          "cumulativeTimeSec": 1888,
+          "rankAtLap": 1
+        }
+      ],
+      "dataQuality": "ok"
+    },
+    {
+      "riderId": "TKI-212-0068",
+      "name": "平山 大都",
+      "finalPosition": 2,
+      "status": "finished",
+      "laps": [
+        {
+          "lapNumber": 1,
+          "lapTimeSec": 483,
+          "cumulativeTimeSec": 483,
+          "rankAtLap": 3
+        },
+        {
+          "lapNumber": 2,
+          "lapTimeSec": 490,
+          "cumulativeTimeSec": 973,
+          "rankAtLap": 2
+        },
+        {
+          "lapNumber": 3,
+          "lapTimeSec": 518,
+          "cumulativeTimeSec": 1491,
+          "rankAtLap": 2
+        },
+        {
+          "lapNumber": 4,
+          "lapTimeSec": 502,
+          "cumulativeTimeSec": 1993,
+          "rankAtLap": 2
+        }
+      ],
+      "dataQuality": "ok"
+    },
+    {
+      "riderId": "CCM-212-0007",
+      "name": "綱嶋 一信",
+      "finalPosition": 3,
+      "status": "finished",
+      "laps": [
+        {
+          "lapNumber": 1,
+          "lapTimeSec": 481,
+          "cumulativeTimeSec": 481,
+          "rankAtLap": 2
+        },
+        {
+          "lapNumber": 2,
+          "lapTimeSec": 497,
+          "cumulativeTimeSec": 978,
+          "rankAtLap": 3
+        },
+        {
+          "lapNumber": 3,
+          "lapTimeSec": 523,
+          "cumulativeTimeSec": 1501,
+          "rankAtLap": 3
+        },
+        {
+          "lapNumber": 4,
+          "lapTimeSec": 497,
+          "cumulativeTimeSec": 1998,
+          "rankAtLap": 3
+        }
+      ],
+      "dataQuality": "ok"
+    }
+  ]
 }

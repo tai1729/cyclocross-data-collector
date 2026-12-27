@@ -2,6 +2,39 @@
   "raceId": "29890",
   "raceName": "2026-12-27 東海シクロクロス 第3戦 岐阜県池田町南部公園（東海クロス）",
   "category": "WU17",
-  "updatedAt": "2026-12-27T01:02:07.462Z",
-  "riders": []
+  "updatedAt": "2026-12-27T04:01:56.900Z",
+  "raceLapNumbers": [
+    1,
+    2,
+    3
+  ],
+  "riders": [
+    {
+      "riderId": "CCM-212-0006",
+      "name": "綱嶋 勇音",
+      "finalPosition": 1,
+      "status": "finished",
+      "laps": [
+        {
+          "lapNumber": 1,
+          "lapTimeSec": 605,
+          "cumulativeTimeSec": 605,
+          "rankAtLap": 1
+        },
+        {
+          "lapNumber": 2,
+          "lapTimeSec": 666,
+          "cumulativeTimeSec": 1271,
+          "rankAtLap": 1
+        },
+        {
+          "lapNumber": 3,
+          "lapTimeSec": 671,
+          "cumulativeTimeSec": 1942,
+          "rankAtLap": 1
+        }
+      ],
+      "dataQuality": "ok"
+    }
+  ]
 }
