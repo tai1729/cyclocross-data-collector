@@ -1,0 +1,67 @@
+{
+  "raceId": "30068",
+  "raceName": "2026-12-27 関西シクロクロス 第7戦 御坊（関西クロス）",
+  "category": "WU15",
+  "updatedAt": "2026-12-28T09:02:11.384Z",
+  "raceLapNumbers": [
+    1,
+    2,
+    3
+  ],
+  "riders": [
+    {
+      "riderId": "KNS-201-0147",
+      "name": "中川 朋珈",
+      "finalPosition": 1,
+      "status": "finished",
+      "laps": [
+        {
+          "lapNumber": 1,
+          "lapTimeSec": 568.5,
+          "cumulativeTimeSec": 568.5,
+          "rankAtLap": 2
+        },
+        {
+          "lapNumber": 2,
+          "lapTimeSec": 552.9,
+          "cumulativeTimeSec": 1121.4,
+          "rankAtLap": 1
+        },
+        {
+          "lapNumber": 3,
+          "lapTimeSec": 555.8,
+          "cumulativeTimeSec": 1677.2,
+          "rankAtLap": 1
+        }
+      ],
+      "dataQuality": "ok"
+    },
+    {
+      "riderId": "KNS-245-0014",
+      "name": "本多 恋乃",
+      "finalPosition": 2,
+      "status": "finished",
+      "laps": [
+        {
+          "lapNumber": 1,
+          "lapTimeSec": 567.2,
+          "cumulativeTimeSec": 567.2,
+          "rankAtLap": 1
+        },
+        {
+          "lapNumber": 2,
+          "lapTimeSec": 557.5,
+          "cumulativeTimeSec": 1124.7,
+          "rankAtLap": 2
+        },
+        {
+          "lapNumber": 3,
+          "lapTimeSec": 594.3,
+          "cumulativeTimeSec": 1719,
+          "rankAtLap": 2
+        }
+      ],
+      "dataQuality": "ok"
+    }
+  ]
+}
