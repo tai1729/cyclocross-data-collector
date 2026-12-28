@@ -1,0 +1,99 @@
+{
+  "raceId": "29913",
+  "raceName": "2026-12-27 茨城シクロクロス第4戦城里町桂運動公園ステージ（秩父・茨城クロス（関東クロス））",
+  "category": "CK3",
+  "updatedAt": "2026-12-28T11:02:07.162Z",
+  "raceLapNumbers": [
+    1,
+    2
+  ],
+  "excludedRowsByStatus": {
+    "DNS": 2
+  },
+  "riders": [
+    {
+      "riderId": "TCX-223-0018",
+      "name": "伊藤 岳",
+      "finalPosition": 1,
+      "status": "finished",
+      "laps": [
+        {
+          "lapNumber": 1,
+          "lapTimeSec": 452,
+          "cumulativeTimeSec": 452,
+          "rankAtLap": 1
+        },
+        {
+          "lapNumber": 2,
+          "lapTimeSec": 478.7,
+          "cumulativeTimeSec": 930.7,
+          "rankAtLap": 1
+        }
+      ],
+      "dataQuality": "ok"
+    },
+    {
+      "riderId": "CXK-212-0027",
+      "name": "南野 暖",
+      "finalPosition": 2,
+      "status": "finished",
+      "laps": [
+        {
+          "lapNumber": 1,
+          "lapTimeSec": 469.4,
+          "cumulativeTimeSec": 469.4,
+          "rankAtLap": 2
+        },
+        {
+          "lapNumber": 2,
+          "lapTimeSec": 506.1,
+          "cumulativeTimeSec": 975.5,
+          "rankAtLap": 2
+        }
+      ],
+      "dataQuality": "ok"
+    },
+    {
+      "riderId": "CXK-201-0059",
+      "name": "宗像 奏",
+      "finalPosition": 3,
+      "status": "finished",
+      "laps": [
+        {
+          "lapNumber": 1,
+          "lapTimeSec": 494.3,
+          "cumulativeTimeSec": 494.3,
+          "rankAtLap": 3
+        },
+        {
+          "lapNumber": 2,
+          "lapTimeSec": 555.2,
+          "cumulativeTimeSec": 1049.5,
+          "rankAtLap": 3
+        }
+      ],
+      "dataQuality": "ok"
+    },
+    {
+      "riderId": "CXK-256-0058",
+      "name": "梶村 実乃理",
+      "finalPosition": 4,
+      "status": "finished",
+      "laps": [
+        {
+          "lapNumber": 1,
+          "lapTimeSec": 615.5,
+          "cumulativeTimeSec": 615.5,
+          "rankAtLap": 4
+        },
+        {
+          "lapNumber": 2,
+          "lapTimeSec": 601.3,
+          "cumulativeTimeSec": 1216.8,
+          "rankAtLap": 4
+        }
+      ],
+      "dataQuality": "ok"
+    }
+  ]
+}

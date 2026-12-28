@@ -1,0 +1,43 @@
+{
+  "raceId": "29901",
+  "raceName": "2026-12-27 茨城シクロクロス第4戦城里町桂運動公園ステージ（秩父・茨城クロス（関東クロス））",
+  "category": "MM45",
+  "updatedAt": "2026-12-28T11:02:03.514Z",
+  "raceLapNumbers": [
+    1,
+    2,
+    3
+  ],
+  "excludedRowsByStatus": {
+    "DNS": 1
+  },
+  "riders": [
+    {
+      "riderId": "CXK-189-0002",
+      "name": "印出井 一利",
+      "finalPosition": 1,
+      "status": "finished",
+      "laps": [
+        {
+          "lapNumber": 1,
+          "lapTimeSec": 561.9,
+          "cumulativeTimeSec": 561.9,
+          "rankAtLap": 1
+        },
+        {
+          "lapNumber": 2,
+          "lapTimeSec": 544.7,
+          "cumulativeTimeSec": 1106.6,
+          "rankAtLap": 1
+        },
+        {
+          "lapNumber": 3,
+          "lapTimeSec": 561.5,
+          "cumulativeTimeSec": 1668.1,
+          "rankAtLap": 1
+        }
+      ],
+      "dataQuality": "ok"
+    }
+  ]
+}

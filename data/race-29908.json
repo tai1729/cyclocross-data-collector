@@ -1,0 +1,124 @@
+{
+  "raceId": "29908",
+  "raceName": "2026-12-27 茨城シクロクロス第4戦城里町桂運動公園ステージ（秩父・茨城クロス（関東クロス））",
+  "category": "MM65",
+  "updatedAt": "2026-12-28T11:02:05.755Z",
+  "raceLapNumbers": [
+    1,
+    2,
+    3
+  ],
+  "excludedRowsByStatus": {
+    "DNS": 1
+  },
+  "riders": [
+    {
+      "riderId": "UCX-189-0002",
+      "name": "郡山 智",
+      "finalPosition": 1,
+      "status": "finished",
+      "laps": [
+        {
+          "lapNumber": 1,
+          "lapTimeSec": 520.4,
+          "cumulativeTimeSec": 520.4,
+          "rankAtLap": 1
+        },
+        {
+          "lapNumber": 2,
+          "lapTimeSec": 579.1,
+          "cumulativeTimeSec": 1099.5,
+          "rankAtLap": 1
+        },
+        {
+          "lapNumber": 3,
+          "lapTimeSec": 559.6,
+          "cumulativeTimeSec": 1659.1,
+          "rankAtLap": 1
+        }
+      ],
+      "dataQuality": "ok"
+    },
+    {
+      "riderId": "XTK-223-0085",
+      "name": "高田 昭",
+      "finalPosition": 2,
+      "status": "finished",
+      "laps": [
+        {
+          "lapNumber": 1,
+          "lapTimeSec": 542.3,
+          "cumulativeTimeSec": 542.3,
+          "rankAtLap": 2
+        },
+        {
+          "lapNumber": 2,
+          "lapTimeSec": 568.5,
+          "cumulativeTimeSec": 1110.8,
+          "rankAtLap": 2
+        },
+        {
+          "lapNumber": 3,
+          "lapTimeSec": 561,
+          "cumulativeTimeSec": 1671.8,
+          "rankAtLap": 2
+        }
+      ],
+      "dataQuality": "ok"
+    },
+    {
+      "riderId": "XTK-000-1024",
+      "name": "小川 光一",
+      "finalPosition": 3,
+      "status": "finished",
+      "laps": [
+        {
+          "lapNumber": 1,
+          "lapTimeSec": 558.2,
+          "cumulativeTimeSec": 558.2,
+          "rankAtLap": 3
+        },
+        {
+          "lapNumber": 2,
+          "lapTimeSec": 604.3,
+          "cumulativeTimeSec": 1162.5,
+          "rankAtLap": 3
+        },
+        {
+          "lapNumber": 3,
+          "lapTimeSec": 610.8,
+          "cumulativeTimeSec": 1773.3,
+          "rankAtLap": 3
+        }
+      ],
+      "dataQuality": "ok"
+    },
+    {
+      "riderId": "CHB-178-0012",
+      "name": "小林 一美",
+      "finalPosition": 4,
+      "status": "finished",
+      "laps": [
+        {
+          "lapNumber": 1,
+          "lapTimeSec": 565.3,
+          "cumulativeTimeSec": 565.3,
+          "rankAtLap": 4
+        },
+        {
+          "lapNumber": 2,
+          "lapTimeSec": 609,
+          "cumulativeTimeSec": 1174.3,
+          "rankAtLap": 4
+        },
+        {
+          "lapNumber": 3,
+          "lapTimeSec": 627.7,
+          "cumulativeTimeSec": 1802,
+          "rankAtLap": 4
+        }
+      ],
+      "dataQuality": "ok"
+    }
+  ]
+}

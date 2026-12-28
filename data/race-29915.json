@@ -1,0 +1,104 @@
+{
+  "raceId": "29915",
+  "raceName": "2026-12-27 茨城シクロクロス第4戦城里町桂運動公園ステージ（秩父・茨城クロス（関東クロス））",
+  "category": "CK2",
+  "updatedAt": "2026-12-28T11:02:07.934Z",
+  "raceLapNumbers": [
+    1
+  ],
+  "excludedRowsByStatus": {
+    "DNS": 1
+  },
+  "riders": [
+    {
+      "riderId": "CXK-234-0058",
+      "name": "杉山 晴飛",
+      "finalPosition": 1,
+      "status": "finished",
+      "laps": [
+        {
+          "lapNumber": 1,
+          "lapTimeSec": 482.6,
+          "cumulativeTimeSec": 482.6,
+          "rankAtLap": 1
+        }
+      ],
+      "dataQuality": "ok"
+    },
+    {
+      "riderId": "CXK-212-0137",
+      "name": "丸山 直登",
+      "finalPosition": 2,
+      "status": "finished",
+      "laps": [
+        {
+          "lapNumber": 1,
+          "lapTimeSec": 517.1,
+          "cumulativeTimeSec": 517.1,
+          "rankAtLap": 2
+        }
+      ],
+      "dataQuality": "ok"
+    },
+    {
+      "riderId": "CXK-212-0103",
+      "name": "新藤 匠真",
+      "finalPosition": 3,
+      "status": "finished",
+      "laps": [
+        {
+          "lapNumber": 1,
+          "lapTimeSec": 537.4,
+          "cumulativeTimeSec": 537.4,
+          "rankAtLap": 3
+        }
+      ],
+      "dataQuality": "ok"
+    },
+    {
+      "riderId": "CXK-267-0022",
+      "name": "栗田 陽向",
+      "finalPosition": 4,
+      "status": "finished",
+      "laps": [
+        {
+          "lapNumber": 1,
+          "lapTimeSec": 556.3,
+          "cumulativeTimeSec": 556.3,
+          "rankAtLap": 4
+        }
+      ],
+      "dataQuality": "ok"
+    },
+    {
+      "riderId": "CXK-212-0136",
+      "name": "馬場 悠貴",
+      "finalPosition": 5,
+      "status": "finished",
+      "laps": [
+        {
+          "lapNumber": 1,
+          "lapTimeSec": 557.6,
+          "cumulativeTimeSec": 557.6,
+          "rankAtLap": 5
+        }
+      ],
+      "dataQuality": "ok"
+    },
+    {
+      "riderId": "MDX-267-0080",
+      "name": "中島 朝翔",
+      "finalPosition": 6,
+      "status": "finished",
+      "laps": [
+        {
+          "lapNumber": 1,
+          "lapTimeSec": 593.8,
+          "cumulativeTimeSec": 593.8,
+          "rankAtLap": 6
+        }
+      ],
+      "dataQuality": "ok"
+    }
+  ]
+}
