@@ -1,8 +1,9 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { buildArtifacts, RIDER_INDEX_APPEARANCE_LIMIT } from "../lib/artifacts.js";
+import { readFile } from "node:fs/promises";
+import { buildArtifacts, hasOnlyPendingRaces, RIDER_INDEX_APPEARANCE_LIMIT } from "../lib/artifacts.js";
 import { parseRaceHtml } from "../lib/parseRaceHtml.js";
-import type { MeetEntry } from "../lib/raceConfig.js";
+import { addDays, type MeetEntry } from "../lib/raceConfig.js";
 import type { RaceResult } from "../lib/types.js";
 
 const meet: MeetEntry = {
@@ -428,4 +429,21 @@ test("splits the rider index into one file per season with a manifest", () => {
   assert.equal(seasons["2023-24"]!.totalSources, 1);
   assert.equal(seasons["2024-25"]!.totalSources, 2);
   assert.equal(seasons["2023-24"]!.riders.some((rider) => rider.riderId === "RIDER-1"), false);
+});
+
+test("treats only just-raced missing files as pending", () => {
+  const missing = { stage: "collection" as const, code: "race-file-missing", message: "x", meetId: meet.meetId };
+  const next = (days: number) => addDays(meet.meetDate, days);
+  assert.equal(hasOnlyPendingRaces([missing], [meet], next(0)), true);
+  assert.equal(hasOnlyPendingRaces([missing], [meet], next(1)), true);
+  assert.equal(hasOnlyPendingRaces([missing], [meet], next(2)), false);
+  assert.equal(hasOnlyPendingRaces([], [meet], next(0)), false);
+  assert.equal(hasOnlyPendingRaces([missing, { ...missing, code: "invalid-rank" }], [meet], next(0)), false);
+  assert.equal(hasOnlyPendingRaces([{ ...missing, meetId: "unknown" }], [meet], next(0)), false);
+});
+
+test("the collection workflow does not publish while results are pending", async () => {
+  const workflow = await readFile(new URL("../.github/workflows/collect.yml", import.meta.url), "utf8");
+  assert.match(workflow, /id: artifacts\n\s+run: npm run build-artifacts -- --strict/);
+  assert.match(workflow, /name: Commit and push if changed\n\s+if: steps\.artifacts\.outputs\.pending != 'true'/);
 });

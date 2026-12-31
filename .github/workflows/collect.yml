@@ -45,9 +45,12 @@ jobs:
           fi
 
       - name: Build and validate generated indexes
+        id: artifacts
         run: npm run build-artifacts -- --strict
 
+      # 結果ページがまだ公開されていないときは、欠けたデータを公開せず次の回を待つ。
       - name: Commit and push if changed
+        if: steps.artifacts.outputs.pending != 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"

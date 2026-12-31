@@ -1,7 +1,8 @@
-import { mkdir, readdir, readFile, rm, writeFile } from "node:fs/promises";
+import { appendFile, mkdir, readdir, readFile, rm, writeFile } from "node:fs/promises";
 import { pathToFileURL } from "node:url";
 import path from "node:path";
 import {
+  getJstDate,
   INVENTORY_JSON_PATH,
   MEETS_JSON_PATH,
   RIDER_INDEX_DIR,
@@ -10,7 +11,7 @@ import {
   writeJson,
   type MeetEntry,
 } from "../lib/raceConfig.js";
-import { buildArtifacts, type InventoryFailure, type RiderIndexBySeason } from "../lib/artifacts.js";
+import { buildArtifacts, hasOnlyPendingRaces, type InventoryFailure, type RiderIndexBySeason } from "../lib/artifacts.js";
 import type { RaceResult } from "../lib/types.js";
 
 const DATA_DIR = path.join(import.meta.dirname, "..", "data");
@@ -42,6 +43,7 @@ async function readRace(raceId: string): Promise<RaceResult | undefined> {
 export async function buildAndWriteArtifacts(options: { strict?: boolean } = {}): Promise<{
   failures: InventoryFailure[];
   counts: ReturnType<typeof buildArtifacts>["inventory"]["counts"];
+  pending: boolean;
 }> {
   const meets = await readJson<MeetEntry[]>(MEETS_JSON_PATH);
   const races = new Map<string, RaceResult | undefined>();
@@ -58,11 +60,12 @@ export async function buildAndWriteArtifacts(options: { strict?: boolean } = {})
   await rm(RIDER_INDEX_JSON_PATH, { force: true });
   await writeRiderIndexBySeason(artifacts.riderIndexBySeason);
 
-  if (options.strict && artifacts.inventory.failures.length > 0) {
+  const pending = hasOnlyPendingRaces(artifacts.inventory.failures, meets, getJstDate());
+  if (options.strict && !pending && artifacts.inventory.failures.length > 0) {
     throw new Error(`${artifacts.inventory.failures.length} dataset failure(s) recorded in inventory.json`);
   }
 
-  return { failures: artifacts.inventory.failures, counts: artifacts.inventory.counts };
+  return { failures: artifacts.inventory.failures, counts: artifacts.inventory.counts, pending };
 }
 
 function isMainModule(): boolean {
@@ -71,8 +74,15 @@ function isMainModule(): boolean {
 
 if (isMainModule()) {
   buildAndWriteArtifacts({ strict: process.argv.includes("--strict") })
-    .then(({ counts, failures }) => {
+    .then(async ({ counts, failures, pending }) => {
       console.log(`[OK] inventory: ${counts.events} events / ${counts.races} races / ${counts.indexedRiders} riders`);
+      if (pending) {
+        console.log(
+          `::warning::${failures.length}件のレースの結果ページをまだ取得できません。今回は保存せず、次の回で取り直します。`,
+        );
+        if (process.env.GITHUB_OUTPUT) await appendFile(process.env.GITHUB_OUTPUT, "pending=true\n");
+        return;
+      }
       if (failures.length > 0) process.exitCode = 1;
     })
     .catch((error) => {

@@ -1,4 +1,4 @@
-import { isCanonicalSeason, type MeetEntry } from "./raceConfig.js";
+import { addDays, isCanonicalSeason, type MeetEntry } from "./raceConfig.js";
 import type { RaceResult, Rider } from "./types.js";
 
 export const ARTIFACT_VERSION = 1 as const;
@@ -26,6 +26,31 @@ export interface InventoryFailure {
   stage: "discovery" | "collection" | "validation";
   code: string;
   message: string;
+}
+
+/**
+ * 失敗が「開催日の当日か翌日の、まだ取得できていないレース」だけかを返す。
+ * 結果ページは遅れて公開されることがあり、次の回で取れるため失敗として扱わない。
+ * 翌々日になっても残っていれば、通常どおり失敗として知らせる。
+ */
+export function hasOnlyPendingRaces(
+  failures: readonly InventoryFailure[],
+  meets: readonly MeetEntry[],
+  today: string,
+): boolean {
+  const oldestPendingDate = addDays(today, -1);
+  const meetDates = new Map(meets.map((meet) => [meet.meetId, meet.meetDate]));
+  return (
+    failures.length > 0 &&
+    failures.every((failure) => {
+      const meetDate = failure.meetId ? meetDates.get(failure.meetId) : undefined;
+      return (
+        failure.code === "race-file-missing" &&
+        meetDate !== undefined &&
+        meetDate >= oldestPendingDate
+      );
+    })
+  );
 }
 
 export interface InventoryCategory {
