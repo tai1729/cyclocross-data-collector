@@ -19,17 +19,17 @@ test("retries a transient calendar connection failure with backoff", async () =>
     return new Response("calendar html");
   };
 
-  const html = await fetchCalendarHtml(
+  const html = await fetchCalendarHtml({
     fetchImpl,
-    async (delayMs) => {
+    sleep: async (delayMs) => {
       delays.push(delayMs);
     },
-    () => {},
-  );
+    warn: () => {},
+  });
 
   assert.equal(html, "calendar html");
   assert.equal(attempts, 2);
-  assert.deepEqual(delays, [1_000]);
+  assert.deepEqual(delays, [5_000]);
 });
 
 test("retries HTTP 429 and 5xx responses but not other client errors", async () => {
@@ -43,7 +43,7 @@ test("retries HTTP 429 and 5xx responses but not other client errors", async () 
     };
 
     assert.equal(
-      await fetchCalendarHtml(serverFetch, async () => {}, () => {}),
+      await fetchCalendarHtml({ fetchImpl: serverFetch, sleep: async () => {}, warn: () => {} }),
       "calendar html",
     );
     assert.equal(serverAttempts, 2);
@@ -56,13 +56,13 @@ test("retries HTTP 429 and 5xx responses but not other client errors", async () 
   };
 
   await assert.rejects(
-    fetchCalendarHtml(clientFetch, async () => {}, () => {}),
-    /calendar fetch failed: HTTP 404/,
+    fetchCalendarHtml({ fetchImpl: clientFetch, sleep: async () => {}, warn: () => {} }),
+    /calendar fetch failed: .*HTTP 404/,
   );
   assert.equal(clientAttempts, 1);
 });
 
-test("stops after three failed calendar requests", async () => {
+test("stops after five failed calendar requests", async () => {
   let attempts = 0;
   const fetchImpl: typeof fetch = async () => {
     attempts += 1;
@@ -71,17 +71,23 @@ test("stops after three failed calendar requests", async () => {
   const delays: number[] = [];
 
   await assert.rejects(
-    fetchCalendarHtml(
+    fetchCalendarHtml({
       fetchImpl,
-      async (delayMs) => {
+      sleep: async (delayMs) => {
         delays.push(delayMs);
       },
-      () => {},
-    ),
+      warn: () => {},
+    }),
     /fetch failed/,
   );
-  assert.equal(attempts, 3);
-  assert.deepEqual(delays, [1_000, 2_000]);
+  assert.equal(attempts, 5);
+  assert.deepEqual(delays, [5_000, 15_000, 45_000, 120_000]);
+});
+
+test("meet discovery uses the shared retrying fetch", async () => {
+  const source = await readFile(new URL("../scripts/discover.ts", import.meta.url), "utf8");
+  assert.match(source, /fetchTextWithRetry\(/);
+  assert.doesNotMatch(source, /await fetch\(/);
 });
 
 test("the monthly updater does not rewrite the collection workflow", async () => {

@@ -22,6 +22,7 @@ import {
   type MeetEntry,
   type RaceEntry,
 } from "../lib/raceConfig.js";
+import { fetchTextWithRetry } from "../lib/fetchRetry.js";
 import { writeSiteMetadata } from "../lib/siteMetadata.js";
 
 export const MEET_LIST_URL = "https://data.cyclocross.jp/meet";
@@ -107,12 +108,14 @@ function extractMeetId(url: string): string | null {
 }
 
 async function fetchText(url: string): Promise<{ html: string; url: string }> {
-  const res = await fetch(url, {
-    headers: { "User-Agent": "cyclocross-data-collector (personal project)" },
-    redirect: "follow",
-  });
-  if (!res.ok) throw new Error(`fetch failed: ${url} (HTTP ${res.status})`);
-  return { html: await res.text(), url: res.url };
+  return fetchTextWithRetry(
+    url,
+    {
+      headers: { "User-Agent": "cyclocross-data-collector (personal project)" },
+      redirect: "follow",
+    },
+    { label: "meet" },
+  );
 }
 
 export function readSeasonOptions(html: string): SeasonOption[] {
